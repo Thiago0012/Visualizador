@@ -1,0 +1,3 @@
+edge	from	to	E_TS_Eh	barrier_from_kcal_mol	barrier_to_kcal_mol	status
+0	1	0	0.05529600000000017	34.698763874304106	34.698763874304106	nuclear_path_step_agreement
+1	2	1	0.05529600000000154	34.698763874304966	34.698763874304966	nuclear_path_step_agreement

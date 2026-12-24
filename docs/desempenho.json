@@ -1,0 +1,149 @@
+{
+ "processador": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "nucleos": 4,
+ "python": "3.12.3",
+ "casos": [
+  {
+   "caso": "inicio",
+   "janela_s": 1.185,
+   "memoria_mb": 171,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "abrir:exemplos/programas/orca/dvb_ir.out.gz",
+   "tamanho_mb": 0.028,
+   "abrir_s": 0.019,
+   "quadros": 1,
+   "memoria_mb": 30,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "abrir:exemplos/programas/gaussian/dvb_ir.log.gz",
+   "tamanho_mb": 0.037,
+   "abrir_s": 0.019,
+   "quadros": 1,
+   "memoria_mb": 31,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "abrir:exemplos/butano_diedro_xtb/calc.out",
+   "tamanho_mb": 0.09,
+   "abrir_s": 0.014,
+   "quadros": 37,
+   "memoria_mb": 30,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "abrir:exemplos/formaldeido_b3lyp/resultado.lqcres",
+   "tamanho_mb": 0.007,
+   "abrir_s": 0.007,
+   "quadros": 5,
+   "memoria_mb": 33,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "trajetoria:3000x100",
+   "tamanho_mb": 8.4,
+   "abrir_s": 0.238,
+   "quadros": 100,
+   "memoria_mb": 46,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "trajetoria:300x5000",
+   "tamanho_mb": 40.3,
+   "abrir_s": 0.893,
+   "quadros": 5000,
+   "memoria_mb": 75,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "trajetoria:30000x100",
+   "tamanho_mb": 85.6,
+   "abrir_s": 2.797,
+   "quadros": 100,
+   "memoria_mb": 127,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "cena:300",
+   "atomos": 300,
+   "ligacoes": 200,
+   "perceber_s": 0.108,
+   "montar_s": 0.001,
+   "quadro_ms": 18.5,
+   "gl": "llvmpipe (LLVM 20.1.2, 256 bits)",
+   "memoria_mb": 215,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "cena:3000",
+   "atomos": 3000,
+   "ligacoes": 2000,
+   "perceber_s": 0.099,
+   "montar_s": 0.001,
+   "quadro_ms": 31.1,
+   "gl": "llvmpipe (LLVM 20.1.2, 256 bits)",
+   "memoria_mb": 218,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "cena:30000",
+   "atomos": 30000,
+   "ligacoes": 20000,
+   "perceber_s": 0.092,
+   "montar_s": 0.013,
+   "quadro_ms": 75.0,
+   "gl": "llvmpipe (LLVM 20.1.2, 256 bits)",
+   "memoria_mb": 334,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "cena:99999",
+   "atomos": 99999,
+   "ligacoes": 66666,
+   "perceber_s": 0.339,
+   "montar_s": 0.045,
+   "quadro_ms": 175.3,
+   "gl": "llvmpipe (LLVM 20.1.2, 256 bits)",
+   "memoria_mb": 406,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "campo:orbital",
+   "funcoes": 32,
+   "pontos": 762300,
+   "calcular_s": 0.742,
+   "isosuperficie_s": 0.207,
+   "memoria_mb": 510,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "campo:densidade",
+   "funcoes": 32,
+   "pontos": 762300,
+   "calcular_s": 0.847,
+   "isosuperficie_s": 0.201,
+   "memoria_mb": 536,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "campo:elf",
+   "funcoes": 32,
+   "pontos": 762300,
+   "calcular_s": 2.222,
+   "isosuperficie_s": 0.229,
+   "memoria_mb": 735,
+   "memoria_base_mb": 14
+  },
+  {
+   "caso": "campo:potencial",
+   "funcoes": 32,
+   "pontos": 53792,
+   "calcular_s": 0.717,
+   "isosuperficie_s": 0.04,
+   "memoria_mb": 1020,
+   "memoria_base_mb": 14
+  }
+ ]
+}

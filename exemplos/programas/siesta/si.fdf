@@ -1,0 +1,40 @@
+SystemName  silicio
+SystemLabel si
+NumberOfSpecies 1
+NumberOfAtoms 2
+%block ChemicalSpeciesLabel
+ 1 14 Si
+%endblock ChemicalSpeciesLabel
+PAO.BasisSize DZP
+MeshCutoff 150 Ry
+LatticeConstant 5.43 Ang
+%block LatticeVectors
+ 0.0 0.5 0.5
+ 0.5 0.0 0.5
+ 0.5 0.5 0.0
+%endblock LatticeVectors
+AtomicCoordinatesFormat Fractional
+%block AtomicCoordinatesAndAtomicSpecies
+ 0.0 0.0 0.0 1
+ 0.27 0.25 0.25 1
+%endblock AtomicCoordinatesAndAtomicSpecies
+%block kgrid_Monkhorst_Pack
+ 6 0 0 0.
+ 0 6 0 0.
+ 0 0 6 0.
+%endblock kgrid_Monkhorst_Pack
+MD.TypeOfRun CG
+MD.Steps 10
+MD.MaxForceTol 0.02 eV/Ang
+WriteCoorStep true
+WriteForces true
+WriteMullikenPop 1
+BandLinesScale ReciprocalLatticeVectors
+%block BandLines
+1  0.5 0.5 0.5 L
+20 0.0 0.0 0.0 \Gamma
+20 0.5 0.0 0.5 X
+%endblock BandLines
+%block ProjectedDensityOfStates
+-15.0 10.0 0.2 500 eV
+%endblock ProjectedDensityOfStates

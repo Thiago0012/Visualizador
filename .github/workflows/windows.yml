@@ -1,0 +1,72 @@
+name: Windows
+on:
+  pull_request:
+    paths-ignore: ['**.md']
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  OMP_NUM_THREADS: '1'
+jobs:
+  instalador:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Construir
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends nsis gcc-mingw-w64-x86-64 fonts-inter fonts-dejavu-core
+          pipx install uv==0.14.0
+          packaging/windows/construir-instalador.sh dist
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lqcviw-windows
+          path: dist/
+          retention-days: 30
+
+  uso:
+    needs: instalador
+    runs-on: windows-2025
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [programa, nucleo, motores, interface-1, interface-2, interface-3, interface-4]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: true
+          persist-credentials: false
+      - name: Baixar e instalar
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download ${{ github.run_id }} -n lqcviw-windows -D dist
+          packaging/windows/testar-instalador.ps1 instalar
+      - name: Antivírus do Windows
+        if: matrix.parte == 'programa'
+        shell: pwsh
+        run: packaging/windows/testar-instalador.ps1 antivirus
+      - name: Usar o programa instalado
+        if: matrix.parte == 'programa'
+        shell: pwsh
+        run: packaging/windows/testar-instalador.ps1 usar
+      - name: Testes do código
+        if: matrix.parte != 'programa'
+        shell: pwsh
+        run: packaging/windows/testar-instalador.ps1 ${{ matrix.parte }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: registros-${{ matrix.parte }}
+          path: registros/
+          retention-days: 7

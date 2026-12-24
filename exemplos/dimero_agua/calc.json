@@ -1,0 +1,39 @@
+{
+ "engine": "pyscf",
+ "task": "inter",
+ "method": "B3LYP",
+ "basis": "def2-svp",
+ "solvent": "",
+ "extra": "",
+ "charge": 0,
+ "multiplicity": 1,
+ "cores": 2,
+ "memory_mb": 4000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "LQCViw",
+ "options": {
+  "fragments": [
+   [0, 1, 2],
+   [3, 4, 5]
+  ],
+  "fragment_charges": [0, 0],
+  "fragment_multiplicities": [1, 1],
+  "disp": "d3bj"
+ },
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [8, 1, 1, 8, 1, 1],
+ "coords": [
+  [-1.551007, -0.11452, 0.0],
+  [-1.934259, 0.762503, 0.0],
+  [-0.599677, 0.040712, 0.0],
+  [1.350625, 0.111469, 0.0],
+  [1.680398, -0.373741, -0.758561],
+  [1.680398, -0.373741, 0.758561]
+ ],
+ "eps": null
+}

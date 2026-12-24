@@ -1,0 +1,402 @@
+exemplos/ORIGEM.md | não lido: ReadError
+exemplos/agua_cation_uhf/calc.json | não lido: ReadError
+exemplos/agua_cation_uhf/calc.out | Resultado PySCF
+    ponto único | concluído | H2O 1 2.5690 | -75.610454 | - | Energia eletrônica,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals wavefunction | 0
+exemplos/agua_cation_uhf/orbitais.molden | Molden
+    função de onda | concluído | H2O 1 2.5690 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/agua_cation_uhf/resultado.lqcres | Resultado PySCF
+    ponto único | concluído | H2O 1 2.5690 | -75.610454 | - | Energia eletrônica,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals wavefunction | 0
+exemplos/amonia_borano/calc.json | não lido: ReadError
+exemplos/amonia_borano/calc.out | Resultado PySCF
+    energia de interação | concluído | BH6N 1 16.7316 | -83.149678 | - | BSSE,Energia eletrônica,Momento dipolar,Vetor dipolo,ΔE eletrostática + Pauli,ΔE interação,ΔE interação (CP),ΔE orbital (NOCV) | charges orbitals wavefunction | 0
+exemplos/amonia_borano/nocv.molden | Molden
+    função de onda | concluído | BH6N 1 16.7316 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/amonia_borano/orbitais.molden | Molden
+    função de onda | concluído | BH6N 1 16.7316 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/amonia_borano/resultado.lqcres | Resultado PySCF
+    energia de interação | concluído | BH6N 1 16.7316 | -83.149678 | - | BSSE,Energia eletrônica,Momento dipolar,Vetor dipolo,ΔE eletrostática + Pauli,ΔE interação,ΔE interação (CP),ΔE orbital (NOCV) | charges orbitals wavefunction | 0
+exemplos/benzeno_nics/calc.json | não lido: ReadError
+exemplos/benzeno_nics/calc.out | Resultado PySCF
+    aromaticidade | concluído | C6H6 1 28.8338 | -232.243454 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals shieldings wavefunction | 0
+exemplos/benzeno_nics/orbitais.molden | Molden
+    função de onda | concluído | C6H6 1 28.8338 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/benzeno_nics/resultado.lqcres | Resultado PySCF
+    aromaticidade | concluído | C6H6 1 28.8338 | -232.243454 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals shieldings wavefunction | 0
+exemplos/butano_diedro_xtb/calc.out | Saída xTB
+    varredura | concluído | C4H10 37 41.0857 | -13.665127 | - | Energia eletrônica,Momento dipolar,Otimização,Vetor dipolo | charges bond_orders path | 0
+exemplos/butano_diedro_xtb/charges | não lido: ReadError
+exemplos/butano_diedro_xtb/mol.xyz | XYZ
+    estrutura | não informado | C4H10 1 38.4534 | - | - |  | | 0
+exemplos/butano_diedro_xtb/wbo | não lido: ReadError
+exemplos/butano_diedro_xtb/xcontrol.inp | não lido: ReadError
+exemplos/butano_diedro_xtb/xtbopt.log | XYZ
+    otimização | não informado | C4H10 9 41.0857 | -13.665125 | - |  | path | 0
+exemplos/butano_diedro_xtb/xtbopt.xyz | XYZ
+    estrutura | não informado | C4H10 1 41.0857 | -13.665127 | - |  | | 0
+exemplos/butano_diedro_xtb/xtbscan.log | XYZ
+    scan | não informado | C4H10 37 41.0857 | -13.665125 | - |  | path | 0
+exemplos/complexos/aucl_pph3.xyz | XYZ
+    estrutura | não informado | C18H15AuClP 1 188.1969 | - | - |  | | 0
+exemplos/cristais/aluminio.bxsf | não lido: ReadError
+exemplos/cristais/cod_1011097.cif | CIF
+    cristal | não informado | O6Si3 1 52.9267 | - | - | Grupo espacial | | 0
+exemplos/cristais/cod_9004141.cif | CIF
+    cristal | não informado | O4Ti2 1 27.4035 | - | - | Grupo espacial | | 0
+exemplos/cristais/cod_9004143.cif | CIF
+    cristal | não informado | O4Ti2 1 27.5455 | - | - | Grupo espacial | | 0
+exemplos/cristais/metoxiacetanilida.cif | CIF
+    cristal | não informado | C72H88N8O16 1 3520.9872 | - | - | Grupo espacial | | 0
+exemplos/cristais/nacl.vasp | POSCAR/CONTCAR
+    cristal | não informado | Cl4Na4 1 33.8412 | - | - |  | | 0
+exemplos/crotonaldeido_rmn/E/calc.json | não lido: ReadError
+exemplos/crotonaldeido_rmn/E/resultado.lqcres | Resultado PySCF
+    RMN | concluído | C4H6O 1 28.6194 | -231.238219 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | shieldings | 0
+exemplos/crotonaldeido_rmn/Z/calc.json | não lido: ReadError
+exemplos/crotonaldeido_rmn/Z/resultado.lqcres | Resultado PySCF
+    RMN | concluído | C4H6O 1 30.7914 | -231.233783 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | shieldings | 0
+exemplos/diels_alder/calc.json | não lido: ReadError
+exemplos/diels_alder/calc.out | Resultado xTB
+    otimização | concluído | C6H10 1 46.9463 | -17.924837 | - | Energia eletrônica | | 0
+    otimização | concluído | C6H10 1 57.0444 | -17.823072 | - | Energia eletrônica | | 0
+    IRC | concluído | C6H10 74 49.2705 | -17.812259 | 42 59641.011 | Energia eletrônica,Hessiana | path | 0
+exemplos/diels_alder/resultado.lqcres | Resultado xTB
+    otimização | concluído | C6H10 1 46.9463 | -17.924837 | - | Energia eletrônica | | 0
+    otimização | concluído | C6H10 1 57.0444 | -17.823072 | - | Energia eletrônica | | 0
+    IRC | concluído | C6H10 74 49.2705 | -17.812259 | 42 59641.011 | Energia eletrônica,Hessiana | path | 0
+exemplos/diels_alder_distorcao/calc.json | não lido: ReadError
+exemplos/diels_alder_distorcao/resultado.lqcres | Resultado xTB
+    distorção e interação | concluído | C6H10 17 49.2705 | -17.812259 | - | Energia eletrônica | path | 0
+exemplos/dimero_agua/calc.json | não lido: ReadError
+exemplos/dimero_agua/calc.out | Resultado PySCF
+    energia de interação | concluído | H4O2 1 12.0902 | -152.731479 | - | BSSE,Energia eletrônica,Momento dipolar,Vetor dipolo,ΔE interação,ΔE interação (CP) | charges orbitals wavefunction | 0
+exemplos/dimero_agua/orbitais.molden | Molden
+    função de onda | concluído | H4O2 1 12.0902 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/dimero_agua/resultado.lqcres | Resultado PySCF
+    energia de interação | concluído | H4O2 1 12.0902 | -152.731479 | - | BSSE,Energia eletrônica,Momento dipolar,Vetor dipolo,ΔE interação,ΔE interação (CP) | charges orbitals wavefunction | 0
+exemplos/dinamica/alanina_dipeptideo_300K.xyz | XYZ
+    trajetória | não informado | C6H12N2O2 200 89.6849 | -3.598558 | - |  | path | 0
+exemplos/dinamica/argonio_liquido.xyz | extXYZ
+    trajetória | não informado | Ar108 100 2827.5472 | -0.217444 | - |  | path | 0
+exemplos/etilenoglicol_xtb/calc.out | Saída xTB
+    otimização + frequências | concluído | C2H6O2 7 22.9633 | -15.451069 | 24 36002.040 | Energia de ponto zero,Energia eletrônica,Energia livre G,Entalpia H,Momento dipolar,Otimização,Temperatura,Termo entrópico T·S,Vetor dipolo | charges bond_orders orbitals path | 0
+exemplos/etilenoglicol_xtb/charges | não lido: ReadError
+exemplos/etilenoglicol_xtb/g98.out | Saída Gaussian
+    frequências | incompleto | C2H6O2 1 22.9633 | - | 24 36002.042 | Rota | | 1
+exemplos/etilenoglicol_xtb/hessian | não lido: ReadError
+exemplos/etilenoglicol_xtb/mol.xyz | XYZ
+    estrutura | não informado | C2H6O2 1 23.0954 | - | - |  | | 0
+exemplos/etilenoglicol_xtb/vibspectrum | não lido: ReadError
+exemplos/etilenoglicol_xtb/wbo | não lido: ReadError
+exemplos/etilenoglicol_xtb/xtbopt.log | XYZ
+    otimização | não informado | C2H6O2 7 22.9633 | -15.451069 | - |  | path | 0
+exemplos/etilenoglicol_xtb/xtbopt.xyz | XYZ
+    estrutura | não informado | C2H6O2 1 22.9633 | -15.451069 | - |  | | 0
+exemplos/ferroceno_xtb/calc.out | Saída xTB
+    otimização | concluído | C10H10Fe 8 80.3981 | -29.584685 | - | Energia eletrônica,Momento dipolar,Otimização,Vetor dipolo | charges bond_orders path | 0
+exemplos/ferroceno_xtb/charges | não lido: ReadError
+exemplos/ferroceno_xtb/mol.xyz | XYZ
+    estrutura | não informado | C10H10Fe 1 77.1437 | - | - |  | | 0
+exemplos/ferroceno_xtb/wbo | não lido: ReadError
+exemplos/ferroceno_xtb/xtbopt.log | XYZ
+    otimização | não informado | C10H10Fe 8 80.3981 | -29.584685 | - |  | path | 0
+exemplos/ferroceno_xtb/xtbopt.xyz | XYZ
+    estrutura | não informado | C10H10Fe 1 80.3981 | -29.584685 | - |  | | 0
+exemplos/formaldeido_b3lyp/calc.json | não lido: ReadError
+exemplos/formaldeido_b3lyp/calc.out | Resultado PySCF
+    otimização + frequências | concluído | CH2O 5 4.2712 | -114.498216 | 6 11774.779 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/formaldeido_b3lyp/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 4.2712 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_b3lyp/resultado.lqcres | Resultado PySCF
+    otimização + frequências | concluído | CH2O 5 4.2712 | -114.498216 | 6 11774.779 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/formaldeido_cation/relaxado/calc.json | não lido: ReadError
+exemplos/formaldeido_cation/relaxado/calc.out | Resultado PySCF
+    otimização + frequências | concluído | CH2O 3 4.2820 | -114.104728 | 6 10684.740 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals path wavefunction | 1
+exemplos/formaldeido_cation/relaxado/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 4.2820 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_cation/relaxado/resultado.lqcres | Resultado PySCF
+    otimização + frequências | concluído | CH2O 3 4.2820 | -114.104728 | 6 10684.740 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals path wavefunction | 1
+exemplos/formaldeido_cation/vertical/calc.json | não lido: ReadError
+exemplos/formaldeido_cation/vertical/calc.out | Resultado PySCF
+    ponto único | concluído | CH2O 1 4.2712 | -114.103983 | - | Energia eletrônica,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals wavefunction | 0
+exemplos/formaldeido_cation/vertical/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 4.2712 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_cation/vertical/resultado.lqcres | Resultado PySCF
+    ponto único | concluído | CH2O 1 4.2712 | -114.103983 | - | Energia eletrônica,Momento dipolar,Vetor dipolo,⟨S²⟩ | charges orbitals wavefunction | 0
+exemplos/formaldeido_fukui/calc.json | não lido: ReadError
+exemplos/formaldeido_fukui/calc.out | Resultado PySCF
+    reatividade | concluído | CH2O 1 5.2950 | -114.414968 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals wavefunction | 0
+exemplos/formaldeido_fukui/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_fukui/orbitais_mais.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_fukui/orbitais_menos.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_fukui/resultado.lqcres | Resultado PySCF
+    reatividade | concluído | CH2O 1 5.2950 | -114.414968 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals wavefunction | 0
+exemplos/formaldeido_nto/calc.json | não lido: ReadError
+exemplos/formaldeido_nto/calc.out | Resultado PySCF
+    estados excitados | concluído | CH2O 1 5.2950 | -114.414968 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals transitions wavefunction | 0
+exemplos/formaldeido_nto/nto_S1.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_nto/nto_S2.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_nto/nto_S3.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_nto/nto_S4.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_nto/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 5.2950 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_nto/resultado.lqcres | Resultado PySCF
+    estados excitados | concluído | CH2O 1 5.2950 | -114.414968 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals transitions wavefunction | 0
+exemplos/formaldeido_s1/calc.json | não lido: ReadError
+exemplos/formaldeido_s1/nto_S1.molden | Molden
+    função de onda | concluído | CH2O 1 4.6599 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_s1/nto_S2.molden | Molden
+    função de onda | concluído | CH2O 1 4.6599 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_s1/nto_S3.molden | Molden
+    função de onda | concluído | CH2O 1 4.6599 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_s1/orbitais.molden | Molden
+    função de onda | concluído | CH2O 1 4.6599 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/formaldeido_s1/resultado.lqcres | Resultado PySCF
+    otimização de estado excitado | concluído | CH2O 10 4.6599 | -114.361839 | - | Absorção vertical, geometria inicial,Emissão vertical, geometria final,Energia do estado fundamental nesta geometria,Energia eletrônica,Momento dipolar,Reorganização no estado excitado,Reorganização no estado fundamental,Vetor dipolo,ΔE adiabática | charges orbitals transitions path wavefunction | 1
+exemplos/grafeno/ldos_fermi.cube.gz | Gaussian CUBE
+    campo volumétrico | não informado | C2 1 15.4203 | - | - | Grade,Integral na grade,Título | volume | 0
+exemplos/grafeno/potencial.cube.gz | Gaussian CUBE
+    campo volumétrico | não informado | C2 1 15.4203 | - | - | Grade,Integral na grade,Título | volume | 0
+exemplos/hcn_hnc/hcn/calc.json | não lido: ReadError
+exemplos/hcn_hnc/hcn/calc.out | Resultado PySCF
+    otimização + frequências | concluído | CHN 4 2.2295 | -93.419868 | 4 7234.600 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hcn_hnc/hcn/orbitais.molden | Molden
+    função de onda | concluído | CHN 1 2.2295 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/hcn_hnc/hcn/resultado.lqcres | Resultado PySCF
+    otimização + frequências | concluído | CHN 4 2.2295 | -93.419868 | 4 7234.600 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hcn_hnc/hnc/calc.json | não lido: ReadError
+exemplos/hcn_hnc/hnc/calc.out | Resultado PySCF
+    otimização + frequências | concluído | CHN 4 3.3489 | -93.393432 | 4 6868.377 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hcn_hnc/hnc/orbitais.molden | Molden
+    função de onda | concluído | CHN 1 3.3489 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/hcn_hnc/hnc/resultado.lqcres | Resultado PySCF
+    otimização + frequências | concluído | CHN 4 3.3489 | -93.393432 | 4 6868.377 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hcn_hnc/irc/calc.json | não lido: ReadError
+exemplos/hcn_hnc/irc/calc.out | Resultado PySCF
+    otimização | concluído | CHN 1 3.9798 | -93.393447 | - | Energia eletrônica | | 0
+    otimização | concluído | CHN 1 2.9860 | -93.419885 | - | Energia eletrônica | | 0
+    IRC | concluído | CHN 78 2.7288 | -93.339991 | 3 3517.732 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 1
+exemplos/hcn_hnc/irc/orbitais.molden | Molden
+    função de onda | concluído | CHN 1 2.7288 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/hcn_hnc/irc/resultado.lqcres | Resultado PySCF
+    otimização | concluído | CHN 1 3.9798 | -93.393447 | - | Energia eletrônica | | 0
+    otimização | concluído | CHN 1 2.9860 | -93.419885 | - | Energia eletrônica | | 0
+    IRC | concluído | CHN 78 2.7288 | -93.339991 | 3 3517.732 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 1
+exemplos/hcn_hnc/ts/calc.json | não lido: ReadError
+exemplos/hcn_hnc/ts/calc.out | Resultado PySCF
+    estado de transição | concluído | CHN 6 2.7288 | -93.339981 | 3 3517.202 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hcn_hnc/ts/orbitais.molden | Molden
+    função de onda | concluído | CHN 1 2.7288 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/hcn_hnc/ts/resultado.lqcres | Resultado PySCF
+    estado de transição | concluído | CHN 6 2.7288 | -93.339981 | 3 3517.202 | Energia eletrônica,Hessiana,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/hf_varredura/calc.json | não lido: ReadError
+exemplos/hf_varredura/orbitais.molden | Molden
+    função de onda | concluído | FH 1 2.2000 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/hf_varredura/restricoes.txt | não lido: ReadError
+exemplos/hf_varredura/resultado.lqcres | Resultado PySCF
+    varredura | concluído | FH 24 2.2000 | -100.124996 | - | Energia eletrônica,Momento dipolar,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/lobster_gaas/COHPCAR.lobster.gz | COHPCAR
+    ligação em sólidos | concluído | AsGa 1 4.0457 | - | - | Energia de Fermi,Interações | | 0
+exemplos/lobster_gaas/POSCAR | POSCAR/CONTCAR
+    cristal | não informado | AsGa 1 4.0457 | - | - |  | | 0
+exemplos/mapa_2d/etilenoglicol_mapa.xyz | XYZ
+    trajetória | não informado | C2H6O2 144 23.1462 | -15.447253 | - |  | path | 0
+exemplos/metadinamica/HILLS.gz | não lido: ReadError
+exemplos/metadinamica/plumed.dat | não lido: ReadError
+exemplos/metila_rpe/orbitais.molden | Molden
+    função de onda | concluído | CH3 1 4.0187 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/metileno_mecp/calc.json | não lido: ReadError
+exemplos/metileno_mecp/orbitais.molden | Molden
+    função de onda | concluído | CH2 1 3.0779 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/metileno_mecp/resultado.lqcres | Resultado PySCF
+    otimização | concluído | CH2 1 3.0746 | -39.127083 | - | Energia eletrônica | | 0
+    otimização | concluído | CH2 1 3.1860 | -39.149136 | - | Energia eletrônica | | 0
+    cruzamento entre estados de spin | concluído | CH2 5 3.0779 | -39.126980 | - | Cruzamento acima do mínimo de multiplicidade 1,Cruzamento acima do mínimo de multiplicidade 3,Diferença entre os estados no cruzamento,Energia eletrônica,Momento dipolar,Separação adiabática,Vetor dipolo | charges orbitals path wavefunction | 1
+exemplos/moleculas/alanina_dipeptideo.mol | MOL/SDF
+    estrutura | não informado | C6H12N2O2 1 84.1415 | - | - |  | | 0
+exemplos/moleculas/alanina_dipeptideo.xyz | XYZ
+    estrutura | não informado | C6H12N2O2 1 84.1419 | - | - |  | | 0
+exemplos/moleculas/aspirina.mol | MOL/SDF
+    estrutura | não informado | C9H8O4 1 84.6493 | - | - |  | | 0
+exemplos/moleculas/aspirina.xyz | XYZ
+    estrutura | não informado | C9H8O4 1 84.6496 | - | - |  | | 0
+exemplos/moleculas/cafeina.mol | MOL/SDF
+    estrutura | não informado | C8H10N4O2 1 99.0472 | - | - |  | | 0
+exemplos/moleculas/cafeina.xyz | XYZ
+    estrutura | não informado | C8H10N4O2 1 99.0474 | - | - |  | | 0
+exemplos/programas/abinit/rx.abo | Saída ABINIT
+    relaxação ou dinâmica | concluído | Si2 4 4.1623 | -8.767155 | - | Corte de energia,Energia de Fermi,Energia eletrônica | path | 0
+exemplos/programas/abinit/si.abi | Entrada ABINIT
+    geometria | não informado | Si2 1 4.0482 | - | - |  | | 0
+exemplos/programas/abinit/si.abo | Saída ABINIT
+    ponto único | concluído | Si2 1 4.0482 | -8.767155 | - | Corte de energia,Energia de Fermi,Energia eletrônica | | 0
+exemplos/programas/abinit/sio_DS1_EIG | Autovalores do ABINIT
+    bandas | concluído | Si2 1 4.0482 | - | - | Energia de Fermi | bands | 0
+exemplos/programas/cp2k/w-MOS-1_3.molden | Molden
+    função de onda | concluído | H2O 1 28.5596 | - | - | Convenção dos orbitais,Funções de base,Número de elétrons (ocupações) | orbitals wavefunction | 0
+exemplos/programas/cp2k/w-k1-1.pdos | PDOS do CP2K
+    densidade de estados | concluído | H2O 1 28.5596 | - | - | Energia de Fermi | dos | 1
+exemplos/programas/cp2k/w-k2-1.pdos | PDOS do CP2K
+    densidade de estados | concluído | H2O 1 28.5596 | - | - | Energia de Fermi | dos | 1
+exemplos/programas/cp2k/w-pos-1.xyz | XYZ
+    trajetória | não informado | H2O 3 28.5596 | -17.145289 | - |  | path | 0
+exemplos/programas/cp2k/w.inp | Entrada CP2K
+    geometria | não informado | H2O 1 28.6500 | - | - |  | | 0
+exemplos/programas/cp2k/w.out | Saída CP2K
+    otimização | concluído | H2O 3 28.5596 | -17.145289 | - | Energia eletrônica | charges path | 1
+exemplos/programas/dftb/band.out | não lido: ReadError
+exemplos/programas/dftb/detailed.out | detailed.out do DFTB+
+    otimização | concluído | H2O 1 2.1848 | -5.070544 | - | Energia de Fermi,Energia eletrônica,Momento dipolar,Otimização,Vetor dipolo | charges orbitals | 0
+exemplos/programas/dftb/dftb_in.hsd | Entrada DFTB+
+    estrutura | não informado | H2O 1 2.1300 | - | - |  | | 0
+exemplos/programas/dftb/geo_end.gen | DFTB+ gen
+    estrutura | não informado | H2O 1 2.1848 | - | - |  | | 0
+exemplos/programas/elk/BAND.OUT | Bandas do Elk
+    bandas | concluído | Si2 1 12.2161 | - | - |  | bands | 1
+exemplos/programas/elk/BANDLINES.OUT | não lido: ReadError
+exemplos/programas/elk/GEOMETRY.OUT | Entrada Elk
+    geometria | não informado | Si2 1 12.2161 | - | - |  | | 0
+exemplos/programas/elk/PDOS_S01_A0001.OUT | não lido: ReadError
+exemplos/programas/elk/PDOS_S01_A0002.OUT | não lido: ReadError
+exemplos/programas/elk/TDOS.OUT | DOS do Elk
+    densidade de estados | concluído | Si2 1 12.2161 | - | - |  | dos | 0
+exemplos/programas/elk/elk.in | Entrada Elk
+    geometria | não informado | Si2 1 4.0720 | - | - |  | | 0
+exemplos/programas/gaussian/dvb_ir.log.gz | Saída Gaussian
+    frequências | concluído | C10H10 1 69.3384 | -382.308267 | 54 77751.922 | Anisotropia da polarizabilidade,Constantes rotacionais,Energia de ponto zero,Energia eletrônica,Energia interna U,Energia livre G,Entalpia H,Momento dipolar,Polarizabilidade isotrópica,Pressão,Razão virial,Rota,Temperatura,Tensor de polarizabilidade,Vetor dipolo | charges orbitals | 0
+exemplos/programas/gaussian/dvb_raman.log.gz | Saída Gaussian
+    frequências | concluído | C10H10 1 69.3372 | -382.308267 | 54 77751.568 | Anisotropia da polarizabilidade,Constantes rotacionais,Energia de ponto zero,Energia eletrônica,Energia interna U,Energia livre G,Entalpia H,Momento dipolar,Polarizabilidade isotrópica,Pressão,Razão virial,Rota,Temperatura,Tensor de polarizabilidade,Vetor dipolo | charges orbitals | 0
+exemplos/programas/gaussian/dvb_uvvis_td.log.gz | Saída Gaussian
+    estados excitados | concluído | C10H10 1 73.6124 | -382.298543 | - | Constantes rotacionais,Energia eletrônica,Momento dipolar,Razão virial,Rota,Vetor dipolo | charges orbitals transitions | 0
+exemplos/programas/mopac/agua.aux | Arquivo auxiliar do MOPAC (.aux)
+    otimização + frequências | concluído | H2O 1 2.2223 | -0.092082 | 3 7070.720 | Calor de formação,Energia de ponto zero,Momento dipolar,Norma do gradiente,Otimização,Potencial de ionização,Vetor dipolo | charges bond_orders orbitals wavefunction | 0
+exemplos/programas/mopac/agua.mop | Entrada MOPAC
+    geometria | não informado | H2O 1 2.1300 | - | - |  | | 0
+exemplos/programas/mopac/agua.out | Saída MOPAC
+    frequências | concluído | H2O 1 2.2223 | -0.092082 | 3 7070.700 | Calor de formação,Energia de ponto zero,Momento dipolar,Norma do gradiente,Vetor dipolo | | 0
+exemplos/programas/mopac/cation_uhf.aux | Arquivo auxiliar do MOPAC (.aux)
+    otimização | concluído | CH2O 6 4.3825 | 0.329659 | - | Calor de formação,Momento dipolar,Norma do gradiente,Otimização,Potencial de ionização | charges bond_orders orbitals path wavefunction | 0
+exemplos/programas/mopac/formal.arc | .arc do MOPAC
+    geometria | concluído | CH2O 1 4.2522 | -0.032984 | - | Calor de formação | | 0
+exemplos/programas/mopac/formal.aux | Arquivo auxiliar do MOPAC (.aux)
+    otimização | concluído | CH2O 6 4.2522 | -0.032985 | - | Calor de formação,Momento dipolar,Norma do gradiente,Otimização,Potencial de ionização,Vetor dipolo | charges orbitals path wavefunction | 0
+exemplos/programas/mopac/formal.out | Saída MOPAC
+    otimização | concluído | CH2O 1 4.2522 | -0.032984 | - | Calor de formação,Ciclos da otimização,Momento dipolar,Norma do gradiente,Otimização,Potencial de ionização,Vetor dipolo | charges orbitals | 1
+exemplos/programas/nwchem/agua.nw | Entrada NWChem
+    geometria | não informado | H2O 1 2.1300 | - | - |  | | 0
+exemplos/programas/nwchem/agua.out.gz | Saída via cclib
+    otimização + frequências | concluído | H2O 6 2.5960 | -76.407025 | 3 9276.759 | Energia de ponto zero,Energia eletrônica,Entalpia H,Momento dipolar,Otimização,Pressão,Temperatura,Vetor dipolo | charges orbitals transitions path | 1
+exemplos/programas/nwchem/oh.out | Saída via cclib
+    ponto único | concluído | HO 1 0.9700 | -75.393767 | - | Energia eletrônica | charges orbitals | 1
+exemplos/programas/orca/dvb_ir.out.gz | Saída ORCA
+    frequências | concluído | C10H10 1 69.4835 | -382.055109 | 54 77702.660 | Constantes rotacionais,Elétrons integrados na grade,Energia de ponto zero,Energia eletrônica,Energia interna U,Energia livre G,Entalpia H,Momento dipolar,Número de elétrons,Palavras-chave,Pressão,Razão virial,Temperatura,Termo entrópico T·S,Vetor dipolo | charges bond_orders orbitals | 0
+exemplos/programas/orca/dvb_raman.out.gz | Saída ORCA
+    frequências | concluído | C10H10 1 69.4835 | -382.055109 | 54 77891.970 | Constantes rotacionais,Elétrons integrados na grade,Energia de ponto zero,Energia eletrônica,Energia interna U,Energia livre G,Entalpia H,Momento dipolar,Número de elétrons,Palavras-chave,Polarizabilidade isotrópica,Pressão,Razão virial,Temperatura,Termo entrópico T·S,Vetor dipolo | charges bond_orders orbitals | 0
+exemplos/programas/orca/dvb_rmn.out.gz | Saída ORCA
+    RMN | concluído | C10H10 1 69.4835 | -382.056223 | - | Constantes rotacionais,Elétrons integrados na grade,Energia eletrônica,Momento dipolar,Número de elétrons,Palavras-chave,Razão virial,Vetor dipolo | charges bond_orders orbitals shieldings | 0
+exemplos/programas/orca/dvb_uvvis_td.out.gz | Saída ORCA
+    estados excitados | concluído | C10H10 1 69.4835 | -382.055109 | - | Constantes rotacionais,Elétrons integrados na grade,Energia SCF do estado fundamental,Energia eletrônica,Energia total da raiz seguida,Momento dipolar,Número de elétrons,Palavras-chave,Razão virial,Vetor dipolo | charges bond_orders orbitals transitions | 0
+exemplos/programas/phonopy/band.yaml.gz | phonopy
+    fônons | concluído | AuCu 1 4.6500 | - | 6 436.666 | Maior frequência de fônon,Menor frequência de fônon,Pontos q,Átomos na célula primitiva | bands | 0
+exemplos/programas/phonopy/mesh.yaml | phonopy
+    fônons | concluído | AuCu 1 4.6500 | - | - | Maior frequência de fônon,Menor frequência de fônon,Pontos q,Átomos na célula primitiva | bands | 0
+exemplos/programas/psi4/agua.out | Saída via cclib
+    otimização + frequências | incompleto | H2O 3 2.2069 | -76.208973 | 3 10084.182 | Energia eletrônica,Momento dipolar,Otimização,Vetor dipolo | orbitals path | 1
+exemplos/programas/psi4/sapt_agua.out | Saída via cclib
+    interação entre fragmentos | concluído | H4O2 1 12.0902 | - | - | SAPT: dispersão,SAPT: eletrostática,SAPT: indução,SAPT: total,SAPT: troca | | 1
+exemplos/programas/quantum_espresso/dynmat.out | Modos do Quantum ESPRESSO
+    fônons | concluído | Si2 1 4.0720 | - | 6 1568.905 |  | | 0
+exemplos/programas/quantum_espresso/si.bands.dat | Bandas do bands.x
+    bandas | concluído | Si2 1 4.0720 | - | - | Bandas,Pontos k | bands | 0
+exemplos/programas/quantum_espresso/si.bands.in | Entrada pw.x
+    geometria | não informado | Si2 1 4.0720 | - | - |  | | 0
+exemplos/programas/quantum_espresso/si.bands.out | Saída pw.x
+    estrutura | concluído | Si2 1 4.0720 | - | - | Corte da densidade,Corte de energia,Gap de banda,Pontos k | bands | 0
+exemplos/programas/quantum_espresso/si.dos | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.dynG | Matriz dinâmica do ph.x
+    fônons | concluído | Si2 1 4.0720 | - | 6 1568.904 | Constante dielétrica ε∞ (média) | | 0
+exemplos/programas/quantum_espresso/si.nscf.out | Saída pw.x
+    estrutura | concluído | Si2 1 4.0720 | - | - | Corte da densidade,Corte de energia,Energia de Fermi,Pontos k | bands | 0
+exemplos/programas/quantum_espresso/si.pdos_atm#1(Si)_wfc#1(s) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.pdos_atm#1(Si)_wfc#2(p) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.pdos_atm#2(Si)_wfc#1(s) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.pdos_atm#2(Si)_wfc#2(p) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.pdos_tot | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Si2 1 4.0720 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso/si.rho.xsf | XSF
+    estrutura | não informado | Si2 1 4.0720 | - | - |  | volume | 0
+exemplos/programas/quantum_espresso/si.scf.in | Entrada pw.x
+    geometria | não informado | Si2 1 4.0720 | - | - |  | | 0
+exemplos/programas/quantum_espresso/si.scf.out | Saída pw.x
+    ponto único | concluído | Si2 1 4.0720 | -7.919453 | - | Corte da densidade,Corte de energia,Energia eletrônica,Força total,Fundo da condução,Gap de banda,Pontos k,Pressão,Topo da valência | bands | 0
+exemplos/programas/quantum_espresso_ferro/fe.nscf.in | Entrada pw.x
+    geometria | não informado | Fe 1 0.0000 | - | - |  | | 0
+exemplos/programas/quantum_espresso_ferro/fe.nscf.out | Saída pw.x
+    estrutura | concluído | Fe 1 0.0000 | - | - | Corte da densidade,Corte de energia,Energia de Fermi,Pontos k | bands | 0
+exemplos/programas/quantum_espresso_ferro/fe.pdos_atm#1(Fe)_wfc#1(s) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Fe 1 0.0000 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso_ferro/fe.pdos_atm#1(Fe)_wfc#2(d) | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Fe 1 0.0000 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/quantum_espresso_ferro/fe.pdos_tot | DOS do Quantum ESPRESSO
+    densidade de estados | concluído | Fe 1 0.0000 | - | - | Energia de Fermi | dos | 0
+exemplos/programas/siesta/si.DOS | Densidade de estados do SIESTA
+    densidade de estados | concluído | Si2 1 4.1811 | - | - |  | dos | 0
+exemplos/programas/siesta/si.XV | Geometria do SIESTA (.XV)
+    geometria | não informado | Si2 1 4.1811 | - | - |  | | 0
+exemplos/programas/siesta/si.bands | Estrutura de bandas do SIESTA
+    estrutura de bandas | concluído | Si2 1 4.1811 | - | - | Gap de banda | bands | 0
+exemplos/programas/siesta/si.fdf | Entrada SIESTA (.fdf)
+    geometria | não informado | Si2 1 4.1811 | - | - |  | | 0
+exemplos/programas/siesta/si.out | Saída SIESTA
+    otimização | concluído | Si2 7 4.1811 | -8.443355 | - | Corte da malha,Energia eletrônica,Força máxima,Gap de banda,Nível de Fermi | charges path dos bands | 0
+exemplos/programas/siesta_ferro/fe.DOS | Densidade de estados do SIESTA
+    densidade de estados | concluído | Fe 1 0.0000 | - | - |  | dos | 0
+exemplos/programas/siesta_ferro/fe.EIG | Autovalores do SIESTA
+    autovalores | concluído | Fe 1 0.0000 | - | - |  | bands | 0
+exemplos/programas/siesta_ferro/fe.PDOS | Densidade de estados projetada do SIESTA
+    densidade de estados projetada | concluído | Fe 1 0.0000 | - | - |  | dos | 0
+exemplos/programas/siesta_ferro/fe.XV | Geometria do SIESTA (.XV)
+    geometria | não informado | Fe 1 0.0000 | - | - |  | | 0
+exemplos/programas/siesta_ferro/fe.out | Saída SIESTA
+    cálculo | concluído | Fe 1 0.0000 | -127.026943 | - | Corte da malha,Energia eletrônica,Momento magnético total,Nível de Fermi | charges dos bands | 0
+exemplos/propanodiol_crest/calc.out | Saída CREST
+    ensemble | concluído | C3H8O2 21 35.8702 | -18.622440 | - | Confôrmeros únicos,Energia eletrônica,Entropia do ensemble | path | 0
+exemplos/propanodiol_crest/crest.energies | não lido: ReadError
+exemplos/propanodiol_crest/crest_best.xyz | XYZ
+    estrutura | não informado | C3H8O2 1 33.0144 | -18.622440 | - |  | | 0
+exemplos/propanodiol_crest/crest_conformers.xyz | XYZ
+    ensemble | não informado | C3H8O2 21 35.8702 | -18.614873 | - |  | path | 0
+exemplos/propanodiol_crest/mol.xyz | XYZ
+    estrutura | não informado | C3H8O2 1 34.2614 | - | - |  | | 0
+exemplos/propanodiol_crest/wbo | não lido: ReadError
+exemplos/proteinas/1ejg.pdb.gz | PDB
+    estrutura | não informado | C202H310N55O64S6 1 16924.0070 | - | - |  | | 0
+exemplos/proteinas/1ubi.pdb.gz | PDB
+    estrutura | não informado | C378N105O199S 1 50606.9680 | - | - |  | | 0
+exemplos/rede_adts/synthetic.edges.tsv | não lido: ReadError
+exemplos/rede_adts/synthetic.network.json | Rede ADTS
+    rede reacional | concluído | H3 5 2.4180 | 0.055296 | - | Estado da busca,Mínimos,Proveniência,Rotas enumeradas,Selas | network | 0
+exemplos/rede_adts/synthetic.paths.csv | não lido: ReadError
+exemplos/rede_adts/synthetic_caminhos/TS_000.xyz | XYZ
+    estrutura | não informado | H3 1 1.8379 | - | - |  | | 0
+exemplos/rede_adts/synthetic_caminhos/TS_001.xyz | XYZ
+    estrutura | não informado | H3 1 2.4180 | - | - |  | | 0
+exemplos/rede_adts/synthetic_caminhos/extremo_000.xyz | XYZ
+    estrutura | não informado | H3 1 1.6404 | 0.000000 | - |  | | 0
+exemplos/rede_adts/synthetic_caminhos/extremo_001.xyz | XYZ
+    estrutura | não informado | H3 1 1.9580 | 0.000000 | - |  | | 0
+exemplos/rede_adts/synthetic_caminhos/extremo_002.xyz | XYZ
+    estrutura | não informado | H3 1 2.2755 | 0.000000 | - |  | | 0
+exemplos/solidos/silicio_volumes.xyz | extXYZ
+    trajetória | não informado | Si2 9 4.2750 | -7.891677 | - |  | path | 0

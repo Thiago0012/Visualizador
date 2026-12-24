@@ -1,0 +1,24 @@
+# Ambientes Python e caches locais
+.venv/
+.venv-lqcviw/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Artefatos gerados pelo empacotamento Python
+/build/
+/dist/
+*.egg-info/
+
+# Configurações locais e arquivos do sistema
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db

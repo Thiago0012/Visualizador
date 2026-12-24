@@ -1,0 +1,222 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v22.0.6                                **
+ **                                                                           **
+ *******************************************************************************
+ **          Digital Object Identifier (DOI): 10.5281/zenodo.6511958          **
+ **    Visit the DOI location for information on how to cite this program.    **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE:                                Tue Dec 22 04:45:19 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  FORCE      - FORCE CALCULATION SPECIFIED
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  AUX        - OUTPUT AUXILIARY INFORMATION
+ *  VECTORS    - FINAL EIGENVECTORS TO BE PRINTED
+ *  BONDS      - FINAL BOND-ORDER MATRIX TO BE PRINTED
+ *  GRAPH      - GENERATE FILE FOR GRAPHICS
+ *******************************************************************************
+PM7 FORCE VECTORS BONDS GRAPHF AUX
+ agua
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       O          0.00000000  *   0.00000000  *   0.00000000  *
+     2       H          0.96000000  *   0.00000000  *   0.00000000  *
+     3       H         -0.24000000  *   0.93000000  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         O          0.0000      0.0000      0.0000
+     2         H          0.9600      0.0000      0.0000
+     3         H         -0.2400      0.9300      0.0000
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: H2 O  =     3 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C2v 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 4
+
+
+
+          HEAT OF FORMATION =     -57.782281 KCALS/MOLE
+
+
+          CARTESIAN COORDINATE DERIVATIVES
+
+   NUMBER  ATOM         X            Y            Z
+
+     1       O     -2.345516    -3.404210     0.000000
+     2       H      2.204199     0.790362     0.000000
+     3       H      0.141317     2.613848     0.000000
+
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.     1.115     1.441     0.000     1.822
+ HYBRID         0.197     0.254     0.000     0.322
+ SUM            1.312     1.695     0.000     2.144
+
+
+          GRADIENT NORM =   5.42452
+
+          MOLECULAR WEIGHT =   18.02
+
+
+
+          ROTATIONAL CONSTANTS IN CM(-1)
+
+          A =   27.22878720   B =   14.51298789   C =    9.46704011
+
+
+
+           PRINCIPAL MOMENTS OF INERTIA IN UNITS OF 10**(-40)*GRAM-CM**2
+
+          A =        1.0281   B =        1.9288   C =        2.9569
+
+
+          ORIENTATION OF MOLECULE IN FORCE CALCULATION
+
+    NO.       ATOM         X         Y         Z
+
+     1          O      -0.0403   -0.0520    0.0000
+     2          H       0.9197   -0.0520    0.0000
+     3          H      -0.2803    0.8780    0.0000
+
+
+    FIRST DERIVATIVES WILL BE USED IN THE CALCULATION OF SECOND DERIVATIVES
+
+          ESTIMATED TIME TO COMPLETE CALCULATION =        0.04 SECONDS
+
+    FOR POINT-GROUP C2v  THERE ARE   4 UNIQUE SYMMETRY FUNCTIONS.
+
+ STEP:   1 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   2 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   3 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   4 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   5 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   6 TIME =     0.00 SECS, INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   7                       INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   8                       INTEGRAL =      0.00 TIME LEFT: 172800.00
+ STEP:   9                       INTEGRAL =      0.00 TIME LEFT: 172800.00
+
+(To convert to Hartree/Bohr^2, multiply by (10^(-21) x N x a0^2)/(4.184 x 627.51) =  0.0642)
+
+
+           FORCE MATRIX IN MILLIDYNES/ANGSTROM
+
+
+                  O  1       H  2       H  3
+ ------------------------------------------
+     O    1   6.429162
+     H    2   4.078026   4.519987
+     H    3   4.074195   0.842011   4.519987
+
+
+          HEAT OF FORMATION =     -57.782281 KCALS/MOLE
+
+          ZERO POINT ENERGY      10.108 KCAL/MOL
+
+
+           NORMAL COORDINATE ANALYSIS (Total motion = 1 Angstrom)
+
+
+   Root No.       1         2         3
+
+                 1 A1      1 B2      2 A1  
+
+                1414.3    2801.1    2855.3
+  
+           1   -0.0322   -0.0375   -0.0163
+           2   -0.0415    0.0291   -0.0210
+           3    0.0000    0.0000    0.0000
+           4    0.0770    0.4763    0.4759
+           5    0.4676   -0.0003   -0.1017
+           6   -0.0000   -0.0000   -0.0000
+           7    0.4335    0.1187   -0.2174
+           8    0.1907   -0.4612    0.4355
+           9   -0.0000    0.0000   -0.0000
+
+
+           MASS-WEIGHTED COORDINATE ANALYSIS (NORMAL COORDINATES)
+
+
+   Root No.       1         2         3
+
+                 1 A1      1 B2      2 A1  
+
+                1414.3    2801.1    2855.3
+  
+           1   -0.1826   -0.2135   -0.0932
+           2   -0.2354    0.1656   -0.1203
+           3    0.0000    0.0000    0.0000
+           4    0.1097    0.6808    0.6833
+           5    0.6663   -0.0005   -0.1461
+           6   -0.0000   -0.0000   -0.0000
+           7    0.6177    0.1696   -0.3122
+           8    0.2717   -0.6593    0.6254
+           9   -0.0000    0.0000   -0.0000
+
+
+          DESCRIPTION OF VIBRATIONS
+
+
+ VIBRATION          1    1A1         ATOM PAIR     ENERGY CONTRIBUTION    RADIAL
+ FREQUENCY          1414.35         O 1 -- H 2         +50.0% ( 56.9%)      9.5%
+ TRANSITION DIPOLE   0.5179         O 1 -- H 3         +50.0% ( 56.8%)      9.4%
+ TRAVEL (Ang.)       0.2959
+ REDUCED MASS        0.5445
+ EFFECTIVE MASS      1.6876
+ FORCE CONSTANT      0.6417
+
+ VIBRATION          2    1B2         ATOM PAIR     ENERGY CONTRIBUTION    RADIAL
+ FREQUENCY          2801.11         O 1 -- H 2         +50.0% ( 71.7%)     96.7%
+ TRANSITION DIPOLE   1.2461         O 1 -- H 3         +50.0% ( 71.7%)     96.7%
+ TRAVEL (Ang.)       0.2155
+ REDUCED MASS        0.5183
+ EFFECTIVE MASS      1.4957
+ FORCE CONSTANT      2.3961
+
+ VIBRATION          3    2A1         ATOM PAIR     ENERGY CONTRIBUTION    RADIAL
+ FREQUENCY          2855.26         O 1 -- H 3         +50.0% ( 68.6%)     99.9%
+ TRANSITION DIPOLE   0.3937         O 1 -- H 2         +50.0% ( 68.6%)     99.9%
+ TRAVEL (Ang.)       0.2197
+ REDUCED MASS        0.4895
+ EFFECTIVE MASS      1.1565
+ FORCE CONSTANT      2.3510
+
+           FORCE CONSTANT IN CARTESIAN COORDINATES (Millidynes/A)
+
+    ATOM   CHEMICAL       X               Y               Z
+   NUMBER   SYMBOL  FORCE CONSTANT  FORCE CONSTANT  FORCE CONSTANT
+
+      1       O        4.683798        4.193662        0.051610
+      2       H        4.434051        0.640578        0.019471
+      3       H        1.068630        4.005999        0.019471
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.01 SECONDS
+
+ == MOPAC DONE ==

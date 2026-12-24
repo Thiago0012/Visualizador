@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Q de química: o anel é a letra e a lente; a cauda é uma ligação que termina em um átomo. Dentro, um orbital p. -->
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f56b0"/><stop offset="1" stop-color="#0b1f4b"/></linearGradient>
+    <linearGradient id="anel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe0f8"/></linearGradient>
+    <radialGradient id="mais" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#b9e2ff"/><stop offset="0.55" stop-color="#4ba3f0"/><stop offset="1" stop-color="#1c6fcb"/></radialGradient>
+    <radialGradient id="menos" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.5" stop-color="#ff8a4c"/><stop offset="1" stop-color="#dd5316"/></radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#fundo)"/>
+  <path d="M112 38 L180 77 L180 155 L112 194 L44 155 L44 77 Z" fill="#ffffff" fill-opacity="0.07" stroke="url(#anel)" stroke-width="19" stroke-linejoin="round"/>
+  <path d="M160 164 L203 207" stroke="url(#anel)" stroke-width="19" stroke-linecap="round"/>
+  <g transform="rotate(38 112 116)">
+    <path d="M112 114 C74 92 82 57 112 57 C142 57 150 92 112 114 Z" fill="url(#mais)"/>
+    <path d="M112 118 C74 140 82 175 112 175 C142 175 150 140 112 118 Z" fill="url(#menos)"/>
+  </g>
+  <circle cx="204" cy="208" r="27" fill="url(#menos)" stroke="#0f2a60" stroke-width="7"/>
+</svg>

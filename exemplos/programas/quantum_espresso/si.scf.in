@@ -1,0 +1,16 @@
+&control
+ calculation='scf', prefix='si', outdir='/tmp/qe/tsi', pseudo_dir='/usr/share/espresso/pseudo', tprnfor=.true., tstress=.true.
+/
+&system
+ ibrav=2, celldm(1)=10.26, nat=2, ntyp=1, ecutwfc=16, nbnd=8 
+/
+&electrons
+ conv_thr=1d-9
+/
+ATOMIC_SPECIES
+Si 28.086 Si.pz-vbc.UPF
+ATOMIC_POSITIONS crystal
+Si 0 0 0
+Si .25 .25 .25
+K_POINTS automatic
+4 4 4 1 1 1

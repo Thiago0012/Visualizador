@@ -1,0 +1,43 @@
+{
+ "engine": "pyscf",
+ "task": "optfreq",
+ "method": "B3LYP",
+ "basis": "6-31G(d)",
+ "solvent": "",
+ "extra": "",
+ "charge": 0,
+ "multiplicity": 1,
+ "cores": 4,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "HCN",
+ "options": {},
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [
+  1,
+  6,
+  7
+ ],
+ "coords": [
+  [
+   0.0,
+   0.0,
+   -1.07
+  ],
+  [
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.15
+  ]
+ ],
+ "eps": null
+}

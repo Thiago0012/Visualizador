@@ -1,0 +1,192 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v22.0.6                                **
+ **                                                                           **
+ *******************************************************************************
+ **          Digital Object Identifier (DOI): 10.5281/zenodo.6511958          **
+ **    Visit the DOI location for information on how to cite this program.    **
+ *******************************************************************************
+
+                              PM6 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE:                                Tue Dec 22 04:45:19 2026  *
+ *  PM6        - The PM6 Hamiltonian to be used
+ *  PRECISE    - TIGHTER CRITERIA TO BE USED
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  AUX        - OUTPUT AUXILIARY INFORMATION
+ *  GRAPH      - GENERATE FILE FOR GRAPHICS
+ *  MULLIK     - THE MULLIKEN ANALYSIS TO BE PERFORMED
+ *******************************************************************************
+PM6 PRECISE GRAPHF AUX MULLIK
+ formaldeido opt
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       C          0.00000000  *   0.00000000  *   0.00000000  *
+     2       O          1.20000000  *   0.00000000  *   0.00000000  *
+     3       H         -0.60000000  *   0.90000000  *   0.00000000  *
+     4       H         -0.60000000  *  -0.90000000  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         C          0.0000      0.0000      0.0000
+     2         O          1.2000      0.0000      0.0000
+     3         H         -0.6000      0.9000      0.0000
+     4         H         -0.6000     -0.9000      0.0000
+
+ General Reference for PM6:
+ "Optimization of Parameters for Semiempirical Methods V: Modification of NDDO Approximations
+ and Application to 70 Elements", J. J. P. Stewart, J. Mol. Mod., 13, 1173-1213 (2007)
+ URL: https://link.springer.com/article/10.1007/s00894-007-0233-4
+
+           Empirical Formula: C H2 O  =     4 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C2v 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 6
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.002 TIME LEFT:  2.00D  GRAD.:    30.612 HEAT: -20.29424
+ CYCLE:     2 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    32.252 HEAT: -20.43299
+ CYCLE:     3 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     5.965 HEAT: -20.64820
+ CYCLE:     4 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     4.214 HEAT: -20.67025
+ CYCLE:     5 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     0.226 HEAT: -20.69804
+ CYCLE:     6 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     0.009 HEAT: -20.69805
+
+     GRADIENT =  0.00930 IS LESS THAN CUTOFF =  0.05000
+
+
+
+ -------------------------------------------------------------------------------
+ PM6 PRECISE GRAPHF AUX MULLIK
+ formaldeido opt
+
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM6 CALCULATION
+                                                       MOPAC v22.0.6 Linux
+                                                       Tue Dec 22 04:45:19 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =        -20.69805 KCAL/MOL =     -86.60066 KJ/MOL
+
+
+          COSMO AREA              =         60.76 SQUARE ANGSTROMS
+          COSMO VOLUME            =         42.65 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.00930          =       0.00465 PER ATOM
+          IONIZATION POTENTIAL    =         10.203935 EV
+          HOMO LUMO ENERGIES (EV) =        -10.204  0.032
+          NO. OF FILLED LEVELS    =          6
+          MOLECULAR WEIGHT        =         30.0262         POINT GROUP:  C2v 
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H     4    O     2     2.01982
+            H     3    O     2     1.65148
+            H     4    C     1     0.00000
+
+
+          SCF CALCULATIONS        =          8
+
+          WALL-CLOCK TIME         =      0.006 SECONDS
+          COMPUTATION TIME        =      0.007 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       C         -0.00836378  *   0.00000000  *  -0.00000000  *
+     2       O          1.20242700  *  -0.00000000  *   0.00000000  *
+     3       H         -0.59039863  *   0.93028682  *  -0.00000000  *
+     4       H         -0.59039863  *  -0.93028682  *   0.00000000  *
+
+                             CARTESIAN COORDINATES
+
+   1    C       -0.008363780     0.000000000    -0.000000000
+   2    O        1.202426998    -0.000000000     0.000000000
+   3    H       -0.590398626     0.930286817    -0.000000000
+   4    H       -0.590398626    -0.930286818     0.000000000
+
+
+           Empirical Formula: C H2 O  =     4 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C2v 
+
+
+                  EIGENVALUES  
+ -32.00490 -23.55939 -17.17568 -15.14098 -14.75968 -10.20394   0.03194   4.08604
+   4.46043   4.74295
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       
+    1          C           0.236571        3.7634     1.14498     2.61845
+    2          O          -0.422498        6.4225     1.85389     4.56861
+    3          H           0.092963        0.9070     0.90704
+    4          H           0.092963        0.9070     0.90704
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -2.977     0.000    -0.000     2.977
+ HYBRID         0.160     0.000    -0.000     0.160
+ SUM           -2.817     0.000    -0.000     2.817
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz   
+    1  C   1.14498   0.89767   1.06391   0.65686
+    2  O   1.85389   1.29033   1.93514   1.34314
+    3  H   0.90704
+    4  H   0.90704
+
+           MULLIKEN POPULATION ANALYSIS
+
+           DATA FOR GRAPH WRITTEN TO DISK
+
+
+
+        MULLIKEN POPULATIONS AND CHARGES
+
+      NO.  ATOM   POPULATION      CHARGE
+        1    C     3.823857      0.176143
+        2    O     6.447385     -0.447385
+        3    H     0.864379      0.135621
+        4    H     0.864379      0.135621
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.01 SECONDS
+
+ == MOPAC DONE ==

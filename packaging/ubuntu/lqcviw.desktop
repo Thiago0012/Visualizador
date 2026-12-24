@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=LQCViw
+GenericName=Visualizador molecular
+Comment=Visualização, edição e análise de estruturas e cálculos de química computacional
+Exec=lqcviw %F
+Icon=lqcviw
+Terminal=false
+Categories=Education;Science;Chemistry;
+Keywords=química;molécula;ORCA;Gaussian;xTB;ADTS;orbitais;
+StartupWMClass=lqcviw
+MimeType=chemical/x-xyz;chemical/x-pdb;chemical/x-mdl-molfile;chemical/x-mdl-sdfile;chemical/x-cif;chemical/x-lqcviw-project;chemical/x-lqcviw-conjunto;chemical/x-lqcviw-resultado;chemical/x-adts;chemical/x-cube;chemical/x-molden;

@@ -1,0 +1,29 @@
+{
+ "engine": "pyscf",
+ "task": "sp",
+ "method": "B3LYP",
+ "basis": "6-31G(d)",
+ "solvent": "",
+ "extra": "",
+ "charge": 1,
+ "multiplicity": 2,
+ "cores": 1,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "cationsp",
+ "options": {},
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [8, 6, 1, 1],
+ "coords": [
+  [-1.8553463975586348e-15, -6.844253925536713e-05, 1.2096316205063942],
+  [-8.407989571281566e-15, 4.023574877835717e-05, 0.0032131297478445],
+  [1.2133852267608579e-15, 0.9382409963031939, -0.5909644955970146],
+  [-5.669178208464777e-15, -0.938214821025899, -0.5908629268454565]
+ ],
+ "eps": null
+}

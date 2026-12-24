@@ -1,0 +1,43 @@
+{
+ "engine": "pyscf",
+ "task": "sp",
+ "method": "HF",
+ "basis": "6-31G(d)",
+ "solvent": "",
+ "extra": "",
+ "charge": 1,
+ "multiplicity": 2,
+ "cores": 4,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "H2O radical cátion",
+ "options": {},
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [
+  8,
+  1,
+  1
+ ],
+ "coords": [
+  [
+   0.0,
+   0.0,
+   0.117
+  ],
+  [
+   0.0,
+   0.757,
+   -0.469
+  ],
+  [
+   0.0,
+   -0.757,
+   -0.469
+  ]
+ ],
+ "eps": null
+}

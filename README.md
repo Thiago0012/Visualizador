@@ -2,7 +2,7 @@
 
 Programa para abrir, ver, editar e analisar estruturas e cálculos de química computacional, feito para o Laboratório de Química Computacional (LQC). É gratuito e funciona no próprio computador, sem enviar dados para fora.
 
-![LQCViw com as vibrações de um cálculo do ORCA](imagens/vibracoes.png)
+![LQCViw com as vibrações de um cálculo do ORCA](docs/capturas/vibracoes.png)
 
 ## Baixar a versão 1.0.0b12
 
@@ -51,6 +51,45 @@ Lê ORCA, Gaussian, xTB, CREST, PySCF, VASP, Quantum ESPRESSO, CP2K, LAMMPS, GAM
 - No Windows, foi testada em um Windows Server 2025 sem placa de vídeo. Falta conferir em computadores com Windows 10 e 11.
 - O CREST não tem versão para Windows. ORCA e Gaussian não acompanham o programa, porque têm licença própria.
 
-## Licenças
+## Código
 
-A licença do LQCViw ainda será definida pelo laboratório. As bibliotecas e os programas incluídos têm licenças próprias, listadas em [Componentes de terceiros](LICENCAS.md).
+O código do programa está neste repositório. É Python 3.12, com Qt 6 e um motor 3D próprio em OpenGL. Para rodar a partir dele, no Ubuntu:
+
+```sh
+git clone --recurse-submodules https://github.com/Thiago0012/Visualizador && cd Visualizador
+python3.12 -m venv .venv && . .venv/bin/activate
+pip install -e '.[pyscf,teste]'
+lqcviw
+```
+
+Para repetir os testes:
+
+```sh
+xvfb-run -a python -m pytest --ignore=tests/test_interface.py    # leitura, cálculos e ciência
+sh tests/ui_partes.sh                                             # a janela, com todos os controles
+```
+
+Os instaladores são feitos por `packaging/ubuntu/construir-deb.sh` e `packaging/windows/construir-instalador.sh`, os dois em um Ubuntu.
+
+| Pasta | Conteúdo |
+|---|---|
+| [src/lqcviw](src/lqcviw) | O programa |
+| [exemplos](exemplos/ORIGEM.md) | Cálculos de exemplo e a origem de cada um |
+| [tests](tests) | Testes |
+| [packaging](packaging) | Instaladores |
+
+## Documentação
+
+| Documento | Conteúdo |
+|---|---|
+| [Manual](src/lqcviw/data/ajuda/manual.md) | Como usar. Também em Ajuda, F1 |
+| [Recursos e validação](src/lqcviw/data/ajuda/recursos.md) | Situação de cada recurso |
+| [Formatos de arquivo](src/lqcviw/data/ajuda/formatos.md) | O que é lido de cada programa |
+| [Métodos e referências](src/lqcviw/data/ajuda/ciencia.md) | Equações, unidades, hipóteses, validação |
+| [Limitações](src/lqcviw/data/ajuda/limitacoes.md) | O que não foi testado e o que não é feito |
+| [Arquitetura](docs/arquitetura.md) | Como o código está organizado |
+| [Testes e desempenho](docs/testes.md) | Números medidos |
+
+## Licença
+
+A licença do LQCViw está sendo definida pelo laboratório. As bibliotecas e os programas incluídos têm licenças próprias, listadas em [Componentes de terceiros](THIRD_PARTY_NOTICES.md).

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="chemical/x-lqcviw-project"><comment xml:lang="pt_BR">Projeto do LQCViw</comment><glob pattern="*.lqcproj"/></mime-type>
+  <mime-type type="chemical/x-lqcviw-conjunto"><comment xml:lang="pt_BR">Conjunto de arquivos do LQCViw</comment><glob pattern="*.lqcconj"/></mime-type>
+  <mime-type type="chemical/x-lqcviw-resultado"><comment xml:lang="pt_BR">Resultado do LQCViw</comment><glob pattern="*.lqcres"/></mime-type>
+  <mime-type type="chemical/x-adts"><comment xml:lang="pt_BR">Busca de selas do ADTS</comment><glob pattern="*.adts"/></mime-type>
+  <mime-type type="chemical/x-cube"><comment xml:lang="pt_BR">Grade volumétrica CUBE</comment><glob pattern="*.cube"/><glob pattern="*.cub"/></mime-type>
+  <mime-type type="chemical/x-molden"><comment xml:lang="pt_BR">Função de onda Molden</comment><glob pattern="*.molden"/></mime-type>
+  <mime-type type="chemical/x-xyz"><comment xml:lang="pt_BR">Estrutura XYZ</comment><glob pattern="*.xyz"/></mime-type>
+</mime-info>

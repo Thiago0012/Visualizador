@@ -1,0 +1,85 @@
+name: Ubuntu
+on:
+  pull_request:
+    paths-ignore: ['**.md']
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ubuntu-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  OMP_NUM_THREADS: '1'
+  LIBGL_ALWAYS_SOFTWARE: '1'
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [nucleo, interface, interface-wayland]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: true
+          persist-credentials: false
+      - name: Dependências do sistema
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3.12-venv weston xvfb xauth ffmpeg xtb fonts-inter libgl1 libopengl0 libegl1 libgl1-mesa-dri libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxkbcommon-x11-0
+      - name: Instalar
+        run: |
+          python3.12 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/pip" install -q '.[pyscf,teste]' ruff
+          echo "$RUNNER_TEMP/v/bin" >> "$GITHUB_PATH"
+      - name: Verificação estática
+        if: matrix.parte == 'nucleo'
+        run: ruff check --select F,E9 src tests tools
+      - name: Testes do núcleo
+        if: matrix.parte == 'nucleo'
+        run: xvfb-run -a -s "-screen 0 1600x1000x24" python -m pytest -q --ignore=tests/test_interface.py
+      - name: Testes da interface
+        if: matrix.parte == 'interface'
+        run: sh tests/ui_partes.sh "$RUNNER_TEMP"
+      - name: Testes da interface no Wayland
+        if: matrix.parte == 'interface-wayland'
+        run: sh tests/ui_partes.sh "$RUNNER_TEMP" wayland
+      - name: Registros da interface
+        if: failure() && matrix.parte != 'nucleo'
+        run: tail -n 80 "$RUNNER_TEMP"/interface*.log
+
+  pacote:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Construir o .deb
+        run: |
+          pipx install uv==0.14.0
+          packaging/ubuntu/construir-deb.sh dist
+      - name: Falhas de segurança conhecidas
+        # GHSA-rr9w-vmjp-9cg9: divisão no ImageMath do Pillow, sem correção publicada; o LQCViw e as bibliotecas dele não usam o ImageMath.
+        run: uvx pip-audit --disable-pip --require-hashes -r packaging/requisitos-sha256.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9 --ignore-vuln CVE-2026-137940
+      - name: Antivírus
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends clamav clamav-freshclam
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam --quiet
+          mkdir raiz && dpkg-deb -x dist/lqcviw_*_amd64.deb raiz
+          clamscan --version
+          clamscan -r -i --max-filesize=400M --max-scansize=2000M raiz
+      - name: Instalar em Ubuntu 24.04 limpo e usar
+        run: docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/roteiro:ro" ubuntu:24.04 sh /roteiro/ubuntu/testar-pacote.sh
+      - name: Instalar em Ubuntu 26.04 limpo e usar
+        run: docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/roteiro:ro" ubuntu:26.04 sh /roteiro/ubuntu/testar-pacote.sh
+      - name: Instalar em Ubuntu 26.10 limpo e usar
+        run: docker run --rm -v "$PWD/dist:/dist:ro" -v "$PWD/packaging:/roteiro:ro" ubuntu:26.10 sh /roteiro/ubuntu/testar-pacote.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lqcviw-ubuntu
+          path: dist/
+          retention-days: 30

@@ -1,0 +1,14 @@
+&control
+ calculation='nscf', prefix='fe', outdir='/tmp/qe/tfe', pseudo_dir='/usr/share/espresso/pseudo'
+/
+&system
+ ibrav=3, celldm(1)=5.42, nat=1, ntyp=1, ecutwfc=25, ecutrho=200, nspin=2, starting_magnetization(1)=0.5, occupations='smearing', degauss=0.02, nbnd=10
+/
+&electrons
+/
+ATOMIC_SPECIES
+Fe 55.85 Fe.pz-nd-rrkjus.UPF
+ATOMIC_POSITIONS crystal
+Fe 0 0 0
+K_POINTS automatic
+6 6 6 0 0 0

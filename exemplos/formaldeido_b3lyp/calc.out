@@ -1,0 +1,215 @@
+geometric-optimize called with the following command line:
+/home/user/LQCViw/src/lqcviw/engines/pyscf_worker.py calc.json
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-21 22:18:40
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7f5244a0e240> 
+input                     /tmp/tmp5dq0l3x0/7322b821-2307-4b57-85e3-367f2d95ef05 
+logIni                    /opt/venv/lib/python3.12/site-packages/pyscf/geomopt/log.ini 
+maxiter                   200 
+----------------------------------------------------------
+Custom engine selected.
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+12 internal coordinates being used (instead of 12 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 1-2
+Distance 2-3
+Distance 2-4
+Angle 1-2-4
+Angle 3-2-4
+Out-of-Plane 2-1-3-4
+Translation-X 1-4
+Translation-Y 1-4
+Translation-Z 1-4
+Rotation-A 1-4
+Rotation-B 1-4
+Rotation-C 1-4
+<class 'geometric.internal.Distance'> : 3
+<class 'geometric.internal.Angle'> : 2
+<class 'geometric.internal.OutOfPlane'> : 1
+<class 'geometric.internal.TranslationX'> : 1
+<class 'geometric.internal.TranslationY'> : 1
+<class 'geometric.internal.TranslationZ'> : 1
+<class 'geometric.internal.RotationA'> : 1
+<class 'geometric.internal.RotationB'> : 1
+<class 'geometric.internal.RotationC'> : 1
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 200
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Grad  < 3.00e-04
+>  Max-Grad  < 4.50e-04
+>  RMS-Disp  < 1.20e-03
+>  Max-Disp  < 1.80e-03
+> === End Optimization Info ===
+
+Geometry optimization cycle 1
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O   0.000000   0.000000   1.205000    0.000000  0.000000  0.000000
+   C   0.000000   0.000000   0.000000    0.000000  0.000000  0.000000
+   H   0.000000   0.943000  -0.587000    0.000000  0.000000  0.000000
+   H   0.000000  -0.943000  -0.587000    0.000000  0.000000  0.000000
+
+WARN: Mole.unit (Angstrom) is changed to Bohr
+
+converged SCF energy = -114.498182491186
+--------------- DFRKS_Scanner gradients ---------------
+         x                y                z
+0 O     0.0000000000    -0.0000000000    -0.0033911941
+1 C    -0.0000000000    -0.0000000000     0.0008722184
+2 H    -0.0000000000     0.0010883649     0.0012593989
+3 H     0.0000000000    -0.0010883649     0.0012593989
+----------------------------------------------
+cycle 1: E = -114.498182491  dE = -114.498  norm(grad) = 0.00421927
+@passo -114.4981824912 1.218e-03
+Step    0 : Gradient = 2.110e-03/3.391e-03 (rms/max) Energy = -114.4981824912
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.25183e-01 3.25183e-01 1.02350e+00
+
+Geometry optimization cycle 2
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O  -0.000000  -0.004978   1.211249   -0.000000 -0.004978  0.006249
+   C   0.000000   0.003241   0.004524    0.000000  0.003241  0.004524
+   H   0.000000   0.937120  -0.596104    0.000000 -0.005880 -0.009104
+   H  -0.000000  -0.935383  -0.588661   -0.000000  0.007617 -0.001661
+converged SCF energy = -114.49819024419
+--------------- DFRKS_Scanner gradients ---------------
+         x                y                z
+0 O    -0.0000000000    -0.0018216569     0.0006924984
+1 C     0.0000000000     0.0026955457    -0.0000090742
+2 H    -0.0000000000    -0.0008506475    -0.0012337305
+3 H    -0.0000000000    -0.0000228275     0.0005501256
+----------------------------------------------
+cycle 2: E = -114.498190244  dE = -7.753e-06  norm(grad) = 0.00368956
+@passo -114.4981902442 1.065e-03
+Step    1 : Displace = [0m8.262e-03[0m/[0m1.084e-02[0m (rms/max) Trust = 1.000e-01 (=) Grad = [0m1.845e-03[0m/[0m2.696e-03[0m (rms/max) E (change) = -114.4981902442 ([0m-7.753e-06[0m) Quality = [0m0.180[0m
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.25049e-01 4.45040e-01 1.01861e+00
+
+Geometry optimization cycle 3
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O  -0.000000   0.000338   1.210583    0.000000  0.005317 -0.000666
+   C  -0.000000  -0.000163   0.003602   -0.000000 -0.003404 -0.000922
+   H   0.000000   0.937306  -0.591314    0.000000  0.000185  0.004790
+   H  -0.000000  -0.937485  -0.591862   -0.000000 -0.002101 -0.003201
+converged SCF energy = -114.49821482769
+--------------- DFRKS_Scanner gradients ---------------
+         x                y                z
+0 O    -0.0000000000     0.0001130503     0.0009174798
+1 C     0.0000000000    -0.0000859500    -0.0007082863
+2 H     0.0000000000    -0.0001639499    -0.0000235702
+3 H    -0.0000000000     0.0001368229    -0.0001858264
+----------------------------------------------
+cycle 3: E = -114.498214828  dE = -2.45835e-05  norm(grad) = 0.00120179
+@passo -114.4982148277 3.469e-04
+Step    2 : Displace = [0m4.438e-03[0m/[0m5.339e-03[0m (rms/max) Trust = 4.131e-03 ([91m-[0m) Grad = [0m6.009e-04[0m/[0m9.244e-04[0m (rms/max) E (change) = -114.4982148277 ([0m-2.458e-05[0m) Quality = [0m0.797[0m
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.24921e-01 5.34222e-01 9.86345e-01
+
+Geometry optimization cycle 4
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O  -0.000000  -0.000068   1.209632    0.000000 -0.000407 -0.000952
+   C  -0.000000   0.000040   0.003213   -0.000000  0.000203 -0.000389
+   H   0.000000   0.938241  -0.590964   -0.000000  0.000935  0.000350
+   H  -0.000000  -0.938215  -0.590863   -0.000000 -0.000730  0.000999
+converged SCF energy = -114.498215533615
+--------------- DFRKS_Scanner gradients ---------------
+         x                y                z
+0 O     0.0000000000    -0.0000240769    -0.0001523009
+1 C    -0.0000000000     0.0000315816    -0.0000039154
+2 H     0.0000000000     0.0000480778     0.0000648872
+3 H     0.0000000000    -0.0000555768     0.0000911290
+----------------------------------------------
+cycle 4: E = -114.498215534  dE = -7.05926e-07  norm(grad) = 0.000206647
+@passo -114.4982155336 5.965e-05
+Step    3 : Displace = [92m9.736e-04[0m/[92m1.237e-03[0m (rms/max) Trust = 5.842e-03 ([92m+[0m) Grad = [92m1.033e-04[0m/[92m1.542e-04[0m (rms/max) E (change) = -114.4982155336 ([92m-7.059e-07[0m) Quality = [0m0.674[0m
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.24921e-01 5.34222e-01 9.86345e-01
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 10.793 seconds
+converged SCF energy = -114.498215533616
+@passo -114.4982155336 -
+Hessiana analítica…
+
+WARN: Krylov solver reached subspace convergence but true residual |aop(x)+x-b| = 6.065e-04 exceeds tolerance 4.0e-08. Falling back to per-root solve.
+
+converged SCF energy = -114.498214693271
+converged SCF energy = -114.498214693271
+Derivada do dipolo 1 de 12
+converged SCF energy = -114.498212452508
+converged SCF energy = -114.498211998177
+Derivada do dipolo 2 de 12
+converged SCF energy = -114.498177055428
+converged SCF energy = -114.498173300573
+Derivada do dipolo 3 de 12
+converged SCF energy = -114.498207795016
+converged SCF energy = -114.498207795016
+Derivada do dipolo 4 de 12
+converged SCF energy = -114.498188918307
+converged SCF energy = -114.498189512377
+Derivada do dipolo 5 de 12
+converged SCF energy = -114.498169516069
+converged SCF energy = -114.498170238148
+Derivada do dipolo 6 de 12
+converged SCF energy = -114.498214664857
+converged SCF energy = -114.498214664857
+Derivada do dipolo 7 de 12
+converged SCF energy = -114.498204335253
+converged SCF energy = -114.498205098841
+Derivada do dipolo 8 de 12
+converged SCF energy = -114.498208996073
+converged SCF energy = -114.498210238537
+Derivada do dipolo 9 de 12
+converged SCF energy = -114.49821466497
+converged SCF energy = -114.49821466497
+Derivada do dipolo 10 de 12
+converged SCF energy = -114.498205167766
+converged SCF energy = -114.498204264429
+Derivada do dipolo 11 de 12
+converged SCF energy = -114.498208747913
+converged SCF energy = -114.498210486459
+Derivada do dipolo 12 de 12

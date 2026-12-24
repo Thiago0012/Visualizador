@@ -1,0 +1,32 @@
+{
+ "engine": "pyscf",
+ "task": "scan",
+ "method": "B3LYP",
+ "basis": "def2-svp",
+ "solvent": "",
+ "extra": "",
+ "charge": 0,
+ "multiplicity": 1,
+ "cores": 1,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": [
+  [0, 1],
+  0.65,
+  2.2,
+  24
+ ],
+ "timeout": null,
+ "title": "hf",
+ "options": {},
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [9, 1],
+ "coords": [
+  [0.0, 0.0, 0.0],
+  [0.0, 0.0, 0.92]
+ ],
+ "eps": null
+}

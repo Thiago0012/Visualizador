@@ -1,0 +1,30 @@
+{
+ "engine": "pyscf",
+ "task": "mecp",
+ "method": "B3LYP",
+ "basis": "6-31g(d)",
+ "solvent": "",
+ "extra": "",
+ "charge": 0,
+ "multiplicity": 1,
+ "cores": 2,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "Metileno",
+ "options": {
+  "second_multiplicity": 3
+ },
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [6, 1, 1],
+ "coords": [
+  [0.0, 0.0, 0.0],
+  [0.0, 0.9, 0.6],
+  [0.0, -0.9, 0.6]
+ ],
+ "eps": null
+}

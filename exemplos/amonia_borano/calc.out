@@ -1,0 +1,23 @@
+converged SCF energy = -83.1496778726062
+@passo -83.1496778726 -
+Fragmento 1 com a base do complexo…
+
+WARN: Mole.unit (Angstrom) is changed to Bohr
+
+
+WARN: len(magmom) != natm. Set magmom to zero
+
+converged SCF energy = -26.5545618752344
+Fragmento 1 sozinho…
+converged SCF energy = -26.5541861502161
+Fragmento 2 com a base do complexo…
+
+WARN: Mole.unit (Angstrom) is changed to Bohr
+
+
+WARN: len(magmom) != natm. Set magmom to zero
+
+converged SCF energy = -56.5183622011904
+Fragmento 2 sozinho…
+converged SCF energy = -56.5094911817251
+Canais da interação (NOCV)…

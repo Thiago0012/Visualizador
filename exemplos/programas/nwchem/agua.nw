@@ -1,0 +1,24 @@
+start agua
+geometry units angstroms
+ O 0 0 0
+ H 0.96 0 0
+ H -0.24 0.93 0
+end
+basis spherical
+ * library 6-31g*
+end
+dft
+ xc b3lyp
+end
+task dft optimize
+task dft freq
+property
+ mulliken
+ dipole
+end
+task dft property
+tddft
+ nroots 3
+ notriplet
+end
+task tddft energy

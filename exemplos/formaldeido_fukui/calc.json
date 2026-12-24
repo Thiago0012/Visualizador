@@ -1,0 +1,29 @@
+{
+ "engine": "pyscf",
+ "task": "react",
+ "method": "B3LYP",
+ "basis": "def2-svp",
+ "solvent": "",
+ "extra": "",
+ "charge": 0,
+ "multiplicity": 1,
+ "cores": 2,
+ "memory_mb": 4000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "LQCViw",
+ "options": {},
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [6, 8, 1, 1],
+ "coords": [
+  [0.0, 0.0, -0.53],
+  [0.0, 0.0, 0.675],
+  [0.0, 0.935, -1.11],
+  [0.0, -0.935, -1.11]
+ ],
+ "eps": null
+}

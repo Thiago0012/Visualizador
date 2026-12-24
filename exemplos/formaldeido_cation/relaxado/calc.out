@@ -1,0 +1,142 @@
+geometric-optimize called with the following command line:
+/home/user/LQCViw/src/lqcviw/engines/pyscf_worker.py calc.json
+
+                                        [91m())))))))))))))))/[0m                     
+                                    [91m())))))))))))))))))))))))),[0m                
+                                [91m*)))))))))))))))))))))))))))))))))[0m             
+                        [94m#,[0m    [91m()))))))))/[0m                [91m.)))))))))),[0m          
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m.))))))))*[0m        
+                      [94m*%%%%%%,[0m  [91m))[0m              [93m..[0m              [91m,))))))).[0m      
+                        [94m*%%%%%%,[0m         [93m***************/.[0m        [91m.)))))))[0m     
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m/*********************.[0m       [91m)))))))[0m    
+              [94m.%%%%%%#[0m      [94m*%%%%%%,[0m  [93m*******/,[0m     [93m**********,[0m      [91m.))))))[0m   
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**[0m              [93m********[0m      [91m.))))))[0m  
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m,******[0m      [91m/)))))[0m  
+        [94m%%%%%%[0m      [94m.%%%%%%#[0m      [94m*%%%%%%,[0m    [92m,/////.[0m       [93m******[0m      [91m))))))[0m 
+      [94m#%[0m      [94m%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////,[0m      [93m*****/[0m     [91m,)))))[0m 
+    [94m#%%[0m  [94m%%%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+  [94m#%%%%.[0m      [94m%%%%%#[0m      [94m/%%%%%%*[0m      [94m#%%%%%%[0m   [92m/////)[0m     [93m******[0m      [91m))))),[0m
+    [94m#%%%%##%[0m  [94m%%%#[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m  [92m///////.[0m     [93m/*****[0m      [91m))))).[0m
+      [94m##[0m     [94m%%%[0m      [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [92m////////.[0m      [93m*****/[0m     [91m,)))))[0m 
+        [94m#%%%%#[0m      [94m/%%%%%%/[0m      [94m(%%%%%%[0m      [92m/)/)//[0m       [93m******[0m      [91m))))))[0m 
+          [94m##[0m      [94m.%%%%%%/[0m      [94m(%%%%%%,[0m                  [93m*******[0m      [91m))))))[0m  
+                [94m.%%%%%%/[0m      [94m*%%%%%%,[0m  [93m**.[0m             [93m/*******[0m      [91m.))))))[0m  
+              [94m*%%%%%%/[0m      [94m(%%%%%%[0m   [93m********/*..,*/*********[0m       [91m*))))))[0m   
+                [94m#%%/[0m      [94m(%%%%%%,[0m    [93m*********************/[0m        [91m)))))))[0m    
+                        [94m*%%%%%%,[0m         [93m,**************/[0m         [91m,))))))/[0m     
+                      [94m(%%%%%%[0m   [91m()[0m                              [91m))))))))[0m       
+                      [94m#%%%%,[0m  [91m())))))[0m                        [91m,)))))))),[0m        
+                        [94m#,[0m    [91m())))))))))[0m                [91m,)))))))))).[0m          
+                                 [91m()))))))))))))))))))))))))))))))/[0m             
+                                    [91m())))))))))))))))))))))))).[0m                
+                                         [91m())))))))))))))),[0m                     
+
+-=# [1;94m geomeTRIC started. Version: 1.1.1 [0m #=-
+Current date and time: 2026-12-22 08:12:43
+#========================================================#
+#| [92m    Arguments passed to driver run_optimizer():     [0m |#
+#========================================================#
+customengine              <pyscf.geomopt.geometric_solver.PySCFEngine object at 0x7f33fef47500> 
+input                     /tmp/tmp2y5ja_p1/4a593790-473d-4df2-8e9a-f91fef4e374b 
+logIni                    /opt/venv/lib/python3.12/site-packages/pyscf/geomopt/log.ini 
+maxiter                   200 
+----------------------------------------------------------
+Custom engine selected.
+Bonds will be generated from interatomic distances less than 1.20 times sum of covalent radii
+12 internal coordinates being used (instead of 12 Cartesians)
+Internal coordinate system (atoms numbered from 1):
+Distance 1-2
+Distance 2-3
+Distance 2-4
+Angle 1-2-4
+Angle 3-2-4
+Out-of-Plane 2-1-3-4
+Translation-X 1-4
+Translation-Y 1-4
+Translation-Z 1-4
+Rotation-A 1-4
+Rotation-B 1-4
+Rotation-C 1-4
+<class 'geometric.internal.Distance'> : 3
+<class 'geometric.internal.Angle'> : 2
+<class 'geometric.internal.OutOfPlane'> : 1
+<class 'geometric.internal.TranslationX'> : 1
+<class 'geometric.internal.TranslationY'> : 1
+<class 'geometric.internal.TranslationZ'> : 1
+<class 'geometric.internal.RotationA'> : 1
+<class 'geometric.internal.RotationB'> : 1
+<class 'geometric.internal.RotationC'> : 1
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 200
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Grad  < 3.00e-04
+>  Max-Grad  < 4.50e-04
+>  RMS-Disp  < 1.20e-03
+>  Max-Disp  < 1.80e-03
+> === End Optimization Info ===
+
+Geometry optimization cycle 1
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O  -0.000000   0.000031   1.185522    0.000000  0.000000  0.000000
+   C   0.000000   0.000019  -0.014651    0.000000  0.000000  0.000000
+   H  -0.000000   0.970998  -0.569916    0.000000  0.000000  0.000000
+   H  -0.000000  -0.971013  -0.569902    0.000000  0.000000  0.000000
+
+WARN: Mole.unit (Angstrom) is changed to Bohr
+
+
+WARN: HOMO -0.327796080873439 >= LUMO -0.327796080873439
+
+converged SCF energy = -114.104728052292  <S^2> = 0.758037  2S+1 = 2.0080209
+--------------- DFUKS_Scanner gradients ---------------
+         x                y                z
+0 O    -0.0000000000     0.0000002634    -0.0000111638
+1 C     0.0000000000     0.0000179898     0.0000114963
+2 H    -0.0000000000    -0.0000106139     0.0000051181
+3 H    -0.0000000000    -0.0000076398    -0.0000056469
+----------------------------------------------
+cycle 1: E = -114.104728052  dE = -114.105  norm(grad) = 2.84535e-05
+@passo -114.1047280523 8.214e-06
+Step    0 : Gradient = 1.423e-05/2.135e-05 (rms/max) Energy = -114.1047280523
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.17089e-01 3.17129e-01 1.04736e+00
+
+Geometry optimization cycle 2
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   O   0.000000   0.000024   1.185526    0.000000 -0.000007  0.000004
+   C  -0.000000   0.000011  -0.014653   -0.000000 -0.000008 -0.000001
+   H   0.000000   0.971010  -0.569922    0.000000  0.000012 -0.000006
+   H   0.000000  -0.971010  -0.569891    0.000000  0.000003  0.000011
+converged SCF energy = -114.104728052813  <S^2> = 0.75803734  2S+1 = 2.0080213
+--------------- DFUKS_Scanner gradients ---------------
+         x                y                z
+0 O     0.0000000000    -0.0000003709    -0.0000024412
+1 C    -0.0000000000     0.0000019637     0.0000031793
+2 H     0.0000000000    -0.0000009436    -0.0000002532
+3 H     0.0000000000    -0.0000006496    -0.0000006811
+----------------------------------------------
+cycle 2: E = -114.104728053  dE = -5.21027e-10  norm(grad) = 4.67984e-06
+@passo -114.1047280528 1.351e-06
+Step    1 : Displace = [92m1.030e-05[0m/[92m1.435e-05[0m (rms/max) Trust = 1.000e-01 (=) Grad = [92m2.340e-06[0m/[92m3.737e-06[0m (rms/max) E (change) = -114.1047280528 ([92m-5.210e-10[0m) Quality = [0m1.219[0m
+Hessian Eigenvalues: 4.50000e-02 5.00000e-02 5.00000e-02 ... 3.17089e-01 3.17129e-01 1.04736e+00
+Converged! =D
+
+    #==========================================================================#
+    #| If this code has benefited your research, please support us by citing: |#
+    #|                                                                        |#
+    #| Wang, L.-P.; Song, C.C. (2016) "Geometry optimization made simple with |#
+    #| translation and rotation coordinates", J. Chem, Phys. 144, 214108.     |#
+    #| http://dx.doi.org/10.1063/1.4952956                                    |#
+    #==========================================================================#
+    Time elapsed since start of run_optimizer: 10.214 seconds
+
+WARN: HOMO -0.327796350524789 >= LUMO -0.327796350524789
+
+converged SCF energy = -114.104728052756  <S^2> = 0.75803712  2S+1 = 2.008021
+@passo -114.1047280528 -
+Hessiana analítica…

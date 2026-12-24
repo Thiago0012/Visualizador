@@ -1,0 +1,12 @@
+Geometry = GenFormat {
+3 C
+O H
+1 1 0 0 0
+2 2 0.96 0 0
+3 2 -0.24 0.93 0
+}
+Driver = GeometryOptimization {}
+Hamiltonian = xTB { Method = "GFN2-xTB" }
+Options { WriteDetailedOut = Yes }
+Analysis { WriteEigenvectors = No }
+ParserOptions { ParserVersion = 12 }

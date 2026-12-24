@@ -1,0 +1,6 @@
+# Projected DOS for atomic kind H at iteration step i = 3, E(Fermi) =    -0.212139 a.u.
+#     MO Eigenvalue [a.u.]      Occupation                 s
+       1         -0.890337        2.000000        0.26023122
+       2         -0.446767        2.000000        0.38260485
+       3         -0.276387        2.000000        0.09352872
+       4         -0.212139        2.000000        0.00000000

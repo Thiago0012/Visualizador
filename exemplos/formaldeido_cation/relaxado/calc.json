@@ -1,0 +1,31 @@
+{
+ "engine": "pyscf",
+ "task": "optfreq",
+ "method": "B3LYP",
+ "basis": "6-31G(d)",
+ "solvent": "",
+ "extra": "",
+ "charge": 1,
+ "multiplicity": 2,
+ "cores": 2,
+ "memory_mb": 2000,
+ "temperature": 298.15,
+ "frozen": [],
+ "constraints": [],
+ "scan": null,
+ "timeout": null,
+ "title": "Cátion do formaldeído",
+ "options": {
+  "ir": false
+ },
+ "product": null,
+ "schema": "lqcviw-pyscf-1",
+ "numbers": [8, 6, 1, 1],
+ "coords": [
+  [-2.511383015616201e-13, 3.072977377480846e-05, 1.185521769996362],
+  [6.853905822427762e-13, 1.8775338368405546e-05, -0.01465123297105457],
+  [-2.4185483639698913e-13, 0.9709975578434966, -0.5699163092270185],
+  [-2.414826614130154e-13, -0.9710129087365592, -0.5699019736896004]
+ ],
+ "eps": null
+}
