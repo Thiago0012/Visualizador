@@ -8,10 +8,10 @@ Programa para abrir, ver, editar e analisar estruturas e cálculos de química c
 
 | Sistema | Arquivo | Tamanho |
 |---|---|---|
-| **Windows 10 e 11** (64 bits) | [`LQCViw-1.0.0b12-windows.exe`](https://github.com/Thiago0012/Visualizador/releases) | 208 MB |
-| **Ubuntu 24.04, 26.04 e 26.10** (64 bits) | [`lqcviw_1.0.0b12_amd64.deb`](https://github.com/Thiago0012/Visualizador/releases) | 155 MB |
+| **Windows 10 e 11** (64 bits) | [**Baixar para Windows**](https://github.com/Thiago0012/Visualizador/releases/download/v1.0.0b12/LQCViw-1.0.0b12-windows.exe) | 209 MB |
+| **Ubuntu 24.04, 26.04 e 26.10** (64 bits) | [**Baixar para Ubuntu**](https://github.com/Thiago0012/Visualizador/releases/download/v1.0.0b12/lqcviw_1.0.0b12_amd64.deb) | 155 MB |
 
-Os arquivos ficam na [página de versões](https://github.com/Thiago0012/Visualizador/releases), em **Assets**.
+[Todas as versões](https://github.com/Thiago0012/Visualizador/releases)
 
 O Python e o xTB já vêm dentro dos dois instaladores. Não é preciso instalar mais nada para começar.
 
