@@ -1,0 +1,15 @@
+# xTB, s-dftd3 e dftd4 para Linux, com as bibliotecas de que dependem, do conda-forge: endereço e SHA-256.
+https://conda.anaconda.org/conda-forge/linux-64/dftd4-4.3.1-gfortran_hdf8bc47_1.conda 5d8d8b7a531b7f519c135bc41e80eaadb7519d71a4ea92fc92a1fb371cf85e24
+https://conda.anaconda.org/conda-forge/linux-64/jonquil-0.3.2-gfortran_h956d735_0.conda aeed4b6fe715a6cac77f3181554386f7bfb4e3264182c11a9cd7d017b605482b
+https://conda.anaconda.org/conda-forge/linux-64/libblas-3.11.0-12_h4a7cf45_openblas.conda 6a6263c3d4a484dbac4ae7a8191be5f868c0574bbc7faa42b258bb59dc6d5fa2
+https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_10.conda 33ebbb8512f7df4586553b20f8b3639cb7c317eff04f77157a24d5c5d9b7f108
+https://conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_10.conda 72939e896b1bf8e26e470092408e15769bf044d5687e6c821c25bea5b0cdd22f
+https://conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_10.conda 8f10809bcc745bca927dabc57eac358045e22aa1382a07af40253d2c55b9dfd8
+https://conda.anaconda.org/conda-forge/linux-64/liblapack-3.11.0-12_h47877c9_openblas.conda f048e68a22fbdd927b8a7e007c3da19c6f1d2c08a9e4f6065af68f463c369f19
+https://conda.anaconda.org/conda-forge/linux-64/libopenblas-0.3.34-pthreads_hf13c14d_2.conda 69a722751e14eab2eb3bfdcb9acb1187afbd962b0c49b48d829341e0f6787f60
+https://conda.anaconda.org/conda-forge/linux-64/mctc-lib-0.7.0-gfortran_h75e9a63_0.conda 40cc19f81f32b059019667a8b86c77410cf32aa3ab01ff453eb83de583140384
+https://conda.anaconda.org/conda-forge/linux-64/multicharge-0.6.0-gfortran_hdf8bc47_0.conda f0edb4ce8979178c1147265b49aa5c7924bcb47b2867990b39b1a95372fd3775
+https://conda.anaconda.org/conda-forge/linux-64/simple-dftd3-1.7.0-gfortran_h75e9a63_0.conda 2bd9f52d5021b327e398c583620f0eb1e77f0dba55147911fceffb03edcfc40b
+https://conda.anaconda.org/conda-forge/linux-64/tblite-0.8.0-gfortran_hdf8bc47_0.conda 9789966514a2b1b0437c27e2f2618fb9c1d1df911d2949c7490574bc85807150
+https://conda.anaconda.org/conda-forge/linux-64/toml-f-0.5.2-gfortran_h956d735_0.conda 3ac706421c1bee724dfb83652bdc1160e624e44e23d7706e5eeaeff0da58e9f7
+https://conda.anaconda.org/conda-forge/linux-64/xtb-6.8.0-gfortran_hdf8bc47_0.conda 4386927a398caecfb40c17dd2b0d9ac67bd1e74b2b44b823788bb343e869c57a

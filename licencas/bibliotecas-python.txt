@@ -1,0 +1,31 @@
+# Versões exatas incluídas nos pacotes. geometric e pyscf-properties são instalados à parte, a partir do código-fonte.
+# python==3.12.13
+# geometric==1.1.1
+# pyscf-properties==0.1.0
+ase==3.30.0
+cclib==1.8.1
+chemfiles==0.10.4
+glcontext==3.3.0
+h5py==3.16.0
+imageio==2.39.0
+imageio-ffmpeg==0.8.2
+lazy-loader==0.6
+moderngl==5.13.0
+networkx==3.7
+numpy==2.5.5
+packaging==26.4
+periodictable==2.1.0
+pillow==13.0.0
+pyparsing==3.3.4
+pyscf==2.15.1
+pyscf-dispersion==1.7.0
+pyside6-essentials==6.12.1
+rdkit==2026.9.3
+scikit-image==0.26.0
+scipy==1.18.1
+setuptools==84.2.1
+shiboken6==6.12.1
+six==1.17.0
+spglib==2.8.0
+tifffile==2026.12.12
+typing_extensions==4.16.0
