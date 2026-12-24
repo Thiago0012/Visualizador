@@ -1,6 +1,6 @@
 # Componentes de terceiros
 
-A licença do LQCViw está sendo definida pelo Laboratório de Química Computacional.
+O LQCViw tem código aberto, sob a licença GNU GPL versão 3 (arquivo `LICENSE`). Os componentes abaixo mantêm as próprias licenças.
 
 ## Bibliotecas incluídas nos pacotes
 
@@ -27,7 +27,7 @@ O texto completo de cada licença acompanha a biblioteca, em `lib/<nome>-<versã
 | periodictable | Domínio público | Dependência do cclib |
 | pyparsing, six, setuptools, packaging | MIT; BSD ou Apache-2.0 | Dependências |
 
-A redistribuição pública do pacote deverá cumprir as condições da LGPL para Qt, PySide6, ASE, s-dftd3 e dftd4: informar o uso, incluir a licença, oferecer o código-fonte correspondente e permitir a substituição das bibliotecas.
+Quem redistribuir o pacote deve cumprir também as condições da LGPL para Qt, PySide6, ASE, s-dftd3 e dftd4: informar o uso, incluir a licença, oferecer o código-fonte correspondente e permitir a substituição das bibliotecas.
 
 ## Programas que acompanham os instaladores
 

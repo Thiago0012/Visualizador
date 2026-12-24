@@ -48,6 +48,7 @@ VIAddVersionKey LegalCopyright "Laboratório de Química Computacional"
   Delete "$INSTDIR\lqcviw.py"
   Delete "$INSTDIR\lqcviw.ico"
   Delete "$INSTDIR\LICENCAS.md"
+  Delete "$INSTDIR\LICENSE.txt"
 !macroend
 
 ; Com o programa aberto, os arquivos em uso não podem ser trocados.

@@ -32,6 +32,7 @@ cp src/lqcviw/data/icones/lqcviw.svg "$R/usr/share/icons/hicolor/scalable/apps/l
 cp packaging/ubuntu/lqcviw.desktop "$R/usr/share/applications/"
 cp packaging/ubuntu/lqcviw.xml "$R/usr/share/mime/packages/"
 cp THIRD_PARTY_NOTICES.md "$R/usr/share/doc/lqcviw/copyright"
+cp LICENSE "$R/usr/share/doc/lqcviw/LICENSE"
 cat > "$R/DEBIAN/control" <<F
 Package: lqcviw
 Version: $(echo "$V" | sed 's/\([0-9]\)\(a\|b\|rc\)\([0-9]\)/\1~\2\3/')

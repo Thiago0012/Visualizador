@@ -2208,5 +2208,5 @@ class MainWindow(QMainWindow):
 
     def about(self):
         QMessageBox.about(self, "Sobre o LQCViw", f"<b>LQCViw {__version__}</b><p>Visualização, edição e análise molecular do Laboratório de Química Computacional.</p>"
-                          f"<p>Funciona localmente, sem telemetria. Usa Qt/PySide6 (LGPL), RDKit (BSD), PySCF (Apache-2.0), geomeTRIC (BSD), ASE (LGPL), cclib (BSD), moderngl (MIT), NumPy, SciPy e scikit-image (BSD). "
-                          f"xTB, CREST, ORCA e Gaussian são programas externos, não incluídos.</p><p>Dados locais: {data_dir()}</p>")
+                          f"<p>Código aberto, sob a licença GNU GPL versão 3. Funciona localmente, sem telemetria.</p><p>Usa Qt/PySide6 (LGPL), RDKit (BSD), PySCF (Apache-2.0), geomeTRIC (BSD), ASE (LGPL), cclib (BSD), moderngl (MIT), NumPy, SciPy e scikit-image (BSD). "
+                          f"O instalador traz o xTB (LGPL). CREST, ORCA e Gaussian são programas externos, não incluídos.</p><p>Dados locais: {data_dir()}</p>")

@@ -92,4 +92,4 @@ Os instaladores são feitos por `packaging/ubuntu/construir-deb.sh` e `packaging
 
 ## Licença
 
-A licença do LQCViw está sendo definida pelo laboratório. As bibliotecas e os programas incluídos têm licenças próprias, listadas em [Componentes de terceiros](THIRD_PARTY_NOTICES.md).
+O LQCViw tem código aberto, sob a licença [GNU GPL versão 3](LICENSE): qualquer pessoa pode usar, copiar e modificar. Quem distribuir uma versão modificada precisa abrir o código dela sob a mesma licença. As bibliotecas e os programas incluídos têm licenças próprias, listadas em [Componentes de terceiros](THIRD_PARTY_NOTICES.md).

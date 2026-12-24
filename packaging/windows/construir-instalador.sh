@@ -33,6 +33,7 @@ cp -r exemplos "$R/exemplos"
 cp packaging/iniciador.py "$R/lqcviw.py"
 cp "$W/lqcviw.ico" "$R/"
 cp THIRD_PARTY_NOTICES.md "$R/LICENCAS.md"
+cp LICENSE "$R/LICENSE.txt"
 for f in Regular Italic Medium SemiBold Bold BoldItalic; do cp "/usr/share/fonts/opentype/inter/Inter-$f.otf" "$R/fontes/"; done
 cp /usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf /usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf "$R/fontes/"
 cp /usr/share/doc/fonts-inter/copyright "$R/fontes/Inter-licenca.txt"; cp /usr/share/doc/fonts-dejavu-core/copyright "$R/fontes/DejaVu-licenca.txt"
